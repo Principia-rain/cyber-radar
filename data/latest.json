@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-28T10:40:28Z",
- "date": "2026-11-28",
+ "generatedAt": "2026-11-29T10:43:45Z",
+ "date": "2026-11-29",
  "ok_sources": 6,
  "sources": {
   "infocon": {
@@ -19,72 +19,72 @@
      {
       "rank": 1,
       "port": "22",
-      "records": 267404,
-      "targets": 278,
-      "sources": 6255
+      "records": 246323,
+      "targets": 276,
+      "sources": 7671
      },
      {
       "rank": 2,
       "port": "443",
-      "records": 211893,
-      "targets": 269,
-      "sources": 10327
+      "records": 217823,
+      "targets": 254,
+      "sources": 10559
      },
      {
       "rank": 3,
       "port": "2222",
-      "records": 183198,
-      "targets": 265,
-      "sources": 2624
+      "records": 152306,
+      "targets": 253,
+      "sources": 2133
      },
      {
       "rank": 4,
       "port": "8080",
-      "records": 134631,
-      "targets": 276,
-      "sources": 2965
+      "records": 128648,
+      "targets": 265,
+      "sources": 8468
      },
      {
       "rank": 5,
       "port": "23",
-      "records": 118955,
-      "targets": 280,
-      "sources": 5893
+      "records": 121238,
+      "targets": 271,
+      "sources": 5183
      },
      {
       "rank": 6,
       "port": "8000",
-      "records": 106853,
-      "targets": 272,
-      "sources": 2000
+      "records": 109341,
+      "targets": 258,
+      "sources": 6574
      },
      {
       "rank": 7,
-      "port": "80",
-      "records": 103021,
-      "targets": 252,
-      "sources": 4246
+      "port": "16767",
+      "records": 95810,
+      "targets": 16,
+      "sources": 3605
      },
      {
       "rank": 8,
       "port": "9000",
-      "records": 93571,
-      "targets": 253,
-      "sources": 1640
+      "records": 76041,
+      "targets": 241,
+      "sources": 1199
      },
      {
       "rank": 9,
-      "port": "16767",
-      "records": 82009,
-      "targets": 14,
-      "sources": 3538
+      "port": "34863",
+      "records": 69517,
+      "targets": 5,
+      "sources": 10930
      },
      {
       "rank": 10,
-      "port": "7547",
-      "records": 68999,
-      "targets": 205,
-      "sources": 1050
+      "port": "80",
+      "records": 62972,
+      "targets": 255,
+      "sources": 6900
      }
     ]
    }
@@ -205,35 +205,35 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "mail.bel.wan.mybluehost.me",
+      "domain": "dierdre45-capital-us.pages.dev",
+      "count": 5
+     },
+     {
+      "domain": "www.roblox.com.et",
       "count": 4
      },
      {
-      "domain": "roblox.com.sy",
+      "domain": "bookingdirect.guestconnecthouse.com",
       "count": 3
      },
      {
-      "domain": "app.ocibank.bofa.us.oci.world",
+      "domain": "invoice.pacecrm.org",
+      "count": 3
+     },
+     {
+      "domain": "qrc.sh",
+      "count": 3
+     },
+     {
+      "domain": "welshmore.co.za",
+      "count": 3
+     },
+     {
+      "domain": "ads-6svy.vercel.app",
       "count": 2
      },
      {
-      "domain": "ebay.zco.mx",
-      "count": 2
-     },
-     {
-      "domain": "fast-messages-241919.framer.app",
-      "count": 2
-     },
-     {
-      "domain": "lagab.co.za",
-      "count": 2
-     },
-     {
-      "domain": "roblox.com.gr",
-      "count": 2
-     },
-     {
-      "domain": "sharefiles.email",
+      "domain": "rbcode.net",
       "count": 2
      }
     ]
@@ -243,9 +243,9 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 3250,
-    "critical_7d": 163,
-    "high_7d": 640,
+    "published_7d": 3008,
+    "critical_7d": 171,
+    "high_7d": 642,
     "critical_list": [
      {
       "cve": "CVE-2026-134882",
