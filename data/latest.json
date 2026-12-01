@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-30T11:57:54Z",
- "date": "2026-11-30",
+ "generatedAt": "2026-12-01T19:38:52Z",
+ "date": "2026-12-01",
  "ok_sources": 6,
  "sources": {
   "infocon": {
@@ -18,73 +18,73 @@
     "top": [
      {
       "rank": 1,
-      "port": "80",
-      "records": 315067,
-      "targets": 258,
-      "sources": 3867
+      "port": "6881",
+      "records": 576690,
+      "targets": 240,
+      "sources": 3938
      },
      {
       "rank": 2,
-      "port": "22",
-      "records": 242685,
-      "targets": 275,
-      "sources": 6245
+      "port": "80",
+      "records": 547889,
+      "targets": 284,
+      "sources": 7681
      },
      {
       "rank": 3,
-      "port": "443",
-      "records": 190559,
-      "targets": 261,
-      "sources": 8654
+      "port": "22",
+      "records": 471817,
+      "targets": 300,
+      "sources": 9726
      },
      {
       "rank": 4,
-      "port": "8000",
-      "records": 172257,
-      "targets": 267,
-      "sources": 2430
+      "port": "443",
+      "records": 386257,
+      "targets": 304,
+      "sources": 13926
      },
      {
       "rank": 5,
-      "port": "8080",
-      "records": 160761,
-      "targets": 270,
-      "sources": 3623
+      "port": "8000",
+      "records": 308701,
+      "targets": 275,
+      "sources": 3190
      },
      {
       "rank": 6,
-      "port": "7547",
-      "records": 145974,
-      "targets": 211,
-      "sources": 926
+      "port": "8080",
+      "records": 283577,
+      "targets": 275,
+      "sources": 4040
      },
      {
       "rank": 7,
-      "port": "9000",
-      "records": 140916,
-      "targets": 242,
-      "sources": 1095
+      "port": "23",
+      "records": 261928,
+      "targets": 288,
+      "sources": 10648
      },
      {
       "rank": 8,
-      "port": "23",
-      "records": 140295,
-      "targets": 278,
-      "sources": 5344
+      "port": "9000",
+      "records": 233475,
+      "targets": 261,
+      "sources": 2367
      },
      {
       "rank": 9,
-      "port": "2222",
-      "records": 61299,
-      "targets": 260,
-      "sources": 2820
+      "port": "7547",
+      "records": 192145,
+      "targets": 230,
+      "sources": 1573
      },
      {
       "rank": 10,
-      "port": "16767",
-      "records": 55486,
-      "targets": 14,
-      "sources": 3188
+      "port": "2222",
+      "records": 160927,
+      "targets": 284,
+      "sources": 3713
      }
     ]
    }
@@ -93,10 +93,26 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1808,
-    "new_7d": 16,
-    "released": "2026-11-27T18:03:12.5733Z",
+    "total": 1810,
+    "new_7d": 15,
+    "released": "2026-11-30T19:44:39.2733Z",
     "recent": [
+     {
+      "cve": "CVE-2026-125160",
+      "vendor": "TYPO3",
+      "product": "TYPO3 CMS",
+      "added": "2026-11-30",
+      "ransomware": false,
+      "desc": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that"
+     },
+     {
+      "cve": "CVE-2026-61500",
+      "vendor": "Rejetto",
+      "product": "HTTP File Server (HFS)",
+      "added": "2026-11-30",
+      "ransomware": false,
+      "desc": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generat"
+     },
      {
       "cve": "CVE-2026-120705",
       "vendor": "OSGeo",
@@ -160,22 +176,6 @@
       "added": "2026-11-25",
       "ransomware": false,
       "desc": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a rem"
-     },
-     {
-      "cve": "CVE-2026-133324",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "added": "2026-11-25",
-      "ransomware": false,
-      "desc": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencin"
-     },
-     {
-      "cve": "CVE-2026-133275",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "added": "2026-11-25",
-      "ransomware": false,
-      "desc": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audi"
      }
     ]
    }
@@ -205,27 +205,11 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "ceastier43-bloxiej-9283jinnyahe.pages.dev",
-      "count": 36
-     },
-     {
-      "domain": "ev-dragder-christopher.pages.dev",
-      "count": 25
-     },
-     {
-      "domain": "id3053.business-hub-agency.com",
-      "count": 3
-     },
-     {
-      "domain": "lost-id-device.live",
+      "domain": "cashapp-secures.io",
       "count": 2
      },
      {
-      "domain": "mapa-lcloudslocalizador.click",
-      "count": 2
-     },
-     {
-      "domain": "mapslocation-fmi.cfd",
+      "domain": "dierdre45-capital-us.pages.dev",
       "count": 2
      },
      {
@@ -233,8 +217,24 @@
       "count": 2
      },
      {
-      "domain": "sp5ct12-kormuni-biz-5oq.pages.dev",
+      "domain": "velkor-jyrex-29n11.pages.dev",
       "count": 2
+     },
+     {
+      "domain": "webmail-oauth.lygrunfeng.com",
+      "count": 2
+     },
+     {
+      "domain": "00f2v-fss-wkvu-4557k-01122026-aa.pages.dev",
+      "count": 1
+     },
+     {
+      "domain": "01tpm-lsv-i0et-r2vt1-21-11-2026-aa.pages.dev",
+      "count": 1
+     },
+     {
+      "domain": "0uk6-8kf61-mehv-aph-yzx508.pages.dev",
+      "count": 1
      }
     ]
    }
@@ -243,58 +243,58 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 3264,
-    "critical_7d": 170,
-    "high_7d": 612,
+    "published_7d": 4077,
+    "critical_7d": 117,
+    "high_7d": 595,
     "critical_list": [
      {
-      "cve": "CVE-2026-62841",
+      "cve": "CVE-2026-78114",
       "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-130169",
+      "cve": "CVE-2026-126984",
       "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-128791",
+      "cve": "CVE-2026-137721",
       "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-9790",
+      "cve": "CVE-2026-137724",
       "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-128797",
+      "cve": "CVE-2026-138223",
       "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-128798",
+      "cve": "CVE-2026-138286",
       "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-59415",
-      "score": 10.0,
+      "cve": "CVE-2026-136835",
+      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-129514",
-      "score": 10.0,
+      "cve": "CVE-2026-137498",
+      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-109484",
-      "score": 10.0,
+      "cve": "CVE-2026-134963",
+      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-86155",
-      "score": 10.0,
+      "cve": "CVE-2026-112732",
+      "score": 9.8,
       "severity": "CRITICAL"
      }
     ]
