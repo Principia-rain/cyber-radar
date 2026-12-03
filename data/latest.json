@@ -1,100 +1,24 @@
 {
- "generatedAt": "2026-12-01T19:38:52Z",
- "date": "2026-12-01",
- "ok_sources": 6,
+ "generatedAt": "2026-12-03T00:46:15Z",
+ "date": "2026-12-03",
+ "ok_sources": 4,
  "sources": {
   "infocon": {
    "label": "SANS ISC 威胁等级",
-   "status": "ok",
-   "data": {
-    "level": "green"
-   }
+   "status": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "scan_pressure": {
    "label": "全球端口扫描压力",
-   "status": "ok",
-   "data": {
-    "source": "SANS ISC",
-    "top": [
-     {
-      "rank": 1,
-      "port": "6881",
-      "records": 576690,
-      "targets": 240,
-      "sources": 3938
-     },
-     {
-      "rank": 2,
-      "port": "80",
-      "records": 547889,
-      "targets": 284,
-      "sources": 7681
-     },
-     {
-      "rank": 3,
-      "port": "22",
-      "records": 471817,
-      "targets": 300,
-      "sources": 9726
-     },
-     {
-      "rank": 4,
-      "port": "443",
-      "records": 386257,
-      "targets": 304,
-      "sources": 13926
-     },
-     {
-      "rank": 5,
-      "port": "8000",
-      "records": 308701,
-      "targets": 275,
-      "sources": 3190
-     },
-     {
-      "rank": 6,
-      "port": "8080",
-      "records": 283577,
-      "targets": 275,
-      "sources": 4040
-     },
-     {
-      "rank": 7,
-      "port": "23",
-      "records": 261928,
-      "targets": 288,
-      "sources": 10648
-     },
-     {
-      "rank": 8,
-      "port": "9000",
-      "records": 233475,
-      "targets": 261,
-      "sources": 2367
-     },
-     {
-      "rank": 9,
-      "port": "7547",
-      "records": 192145,
-      "targets": 230,
-      "sources": 1573
-     },
-     {
-      "rank": 10,
-      "port": "2222",
-      "records": 160927,
-      "targets": 284,
-      "sources": 3713
-     }
-    ]
-   }
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "kev": {
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
     "total": 1810,
-    "new_7d": 15,
+    "new_7d": 5,
     "released": "2026-11-30T19:44:39.2733Z",
     "recent": [
      {
@@ -136,46 +60,6 @@
       "added": "2026-11-27",
       "ransomware": false,
       "desc": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allo"
-     },
-     {
-      "cve": "CVE-2026-103406",
-      "vendor": "Hewlett Packard Enterprise (HPE)",
-      "product": "Juniper Session Smart Conductor and Session Smart Router",
-      "added": "2026-11-25",
-      "ransomware": false,
-      "desc": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router contain an"
-     },
-     {
-      "cve": "CVE-2026-133469",
-      "vendor": "Vates",
-      "product": "Xen Orchestra",
-      "added": "2026-11-25",
-      "ransomware": false,
-      "desc": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that co"
-     },
-     {
-      "cve": "CVE-2025-41450",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "added": "2026-11-25",
-      "ransomware": false,
-      "desc": "Danfoss AK-SM 800A Series contains an improper authentication vulnerability that could allow an atta"
-     },
-     {
-      "cve": "CVE-2023-25914",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "added": "2026-11-25",
-      "ransomware": false,
-      "desc": "Danfoss AK-SM 800A Series contains a path traversal vulnerability that could allow an attacker to ac"
-     },
-     {
-      "cve": "CVE-2023-25915",
-      "vendor": "Danfoss",
-      "product": "AK-SM 800A Series",
-      "added": "2026-11-25",
-      "ransomware": false,
-      "desc": "Danfoss AK-SM 800A Series contains an improper input validation vulnerability that could allow a rem"
      }
     ]
    }
@@ -205,36 +89,36 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "cashapp-secures.io",
+      "domain": "authentication.ms",
+      "count": 3
+     },
+     {
+      "domain": "f005.backblazeb2.com",
+      "count": 3
+     },
+     {
+      "domain": "image-upscaling.net",
+      "count": 3
+     },
+     {
+      "domain": "columbia-server.valethosting.com",
       "count": 2
      },
      {
-      "domain": "dierdre45-capital-us.pages.dev",
+      "domain": "hansaagekofoed1796040710745.1430021.misitiohostgator.com",
       "count": 2
      },
      {
-      "domain": "roblox.com.sy",
+      "domain": "kucoinnxlogis.gitbook.io",
       "count": 2
      },
      {
-      "domain": "velkor-jyrex-29n11.pages.dev",
+      "domain": "olx.pl-oferta8219319391.sbs",
       "count": 2
      },
      {
-      "domain": "webmail-oauth.lygrunfeng.com",
+      "domain": "roblox.ly",
       "count": 2
-     },
-     {
-      "domain": "00f2v-fss-wkvu-4557k-01122026-aa.pages.dev",
-      "count": 1
-     },
-     {
-      "domain": "01tpm-lsv-i0et-r2vt1-21-11-2026-aa.pages.dev",
-      "count": 1
-     },
-     {
-      "domain": "0uk6-8kf61-mehv-aph-yzx508.pages.dev",
-      "count": 1
      }
     ]
    }
@@ -243,15 +127,10 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4077,
-    "critical_7d": 117,
-    "high_7d": 595,
+    "published_7d": 4314,
+    "critical_7d": 105,
+    "high_7d": 519,
     "critical_list": [
-     {
-      "cve": "CVE-2026-78114",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-126984",
       "score": 10.0,
@@ -278,11 +157,6 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-136835",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
       "cve": "CVE-2026-137498",
       "score": 9.9,
       "severity": "CRITICAL"
@@ -293,7 +167,17 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-112732",
+      "cve": "CVE-2026-132165",
+      "score": 9.8,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-136716",
+      "score": 9.8,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-123903",
       "score": 9.8,
       "severity": "CRITICAL"
      }
