@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-04T03:23:23Z",
- "date": "2026-12-04",
+ "generatedAt": "2026-12-05T10:57:40Z",
+ "date": "2026-12-05",
  "ok_sources": 6,
  "sources": {
   "infocon": {
@@ -19,16 +19,72 @@
      {
       "rank": 1,
       "port": "443",
-      "records": 73,
-      "targets": 2,
-      "sources": 40
+      "records": 258902,
+      "targets": 272,
+      "sources": 9521
      },
      {
       "rank": 2,
-      "port": "143",
-      "records": 11,
-      "targets": 2,
-      "sources": 11
+      "port": "23",
+      "records": 241829,
+      "targets": 272,
+      "sources": 5781
+     },
+     {
+      "rank": 3,
+      "port": "22",
+      "records": 194345,
+      "targets": 281,
+      "sources": 5547
+     },
+     {
+      "rank": 4,
+      "port": "8080",
+      "records": 90316,
+      "targets": 271,
+      "sources": 3063
+     },
+     {
+      "rank": 5,
+      "port": "80",
+      "records": 86999,
+      "targets": 244,
+      "sources": 4209
+     },
+     {
+      "rank": 6,
+      "port": "2222",
+      "records": 81856,
+      "targets": 263,
+      "sources": 3587
+     },
+     {
+      "rank": 7,
+      "port": "8000",
+      "records": 77202,
+      "targets": 262,
+      "sources": 1889
+     },
+     {
+      "rank": 8,
+      "port": "9000",
+      "records": 69462,
+      "targets": 238,
+      "sources": 1531
+     },
+     {
+      "rank": 9,
+      "port": "16767",
+      "records": 57116,
+      "targets": 19,
+      "sources": 2869
+     },
+     {
+      "rank": 10,
+      "port": "7547",
+      "records": 56509,
+      "targets": 219,
+      "sources": 1079
      }
     ]
    }
@@ -37,10 +93,34 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1811,
-    "new_7d": 3,
-    "released": "2026-12-03T17:50:29.3601Z",
+    "total": 1814,
+    "new_7d": 6,
+    "released": "2026-12-04T18:49:17.5459Z",
     "recent": [
+     {
+      "cve": "CVE-2026-139934",
+      "vendor": "Microsoft",
+      "product": "Azure API Management (APIM)",
+      "added": "2026-12-04",
+      "ransomware": false,
+      "desc": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unau"
+     },
+     {
+      "cve": "CVE-2026-80325",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "added": "2026-12-04",
+      "ransomware": false,
+      "desc": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerabilit"
+     },
+     {
+      "cve": "CVE-2026-80326",
+      "vendor": "Ping Identity",
+      "product": "PingIDM",
+      "added": "2026-12-04",
+      "ransomware": false,
+      "desc": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a l"
+     },
      {
       "cve": "CVE-2026-87887",
       "vendor": "Acronis",
@@ -93,35 +173,35 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "metamask-docs-ctqr7yuof-consensys-ddffed67.vercel.app",
-      "count": 17
+      "domain": "coinbase-advanced-trial.pages.dev",
+      "count": 7
      },
      {
-      "domain": "roblox.com.ss",
-      "count": 6
+      "domain": "www.roblox.com.ss",
+      "count": 7
      },
      {
-      "domain": "roblox.et",
-      "count": 4
-     },
-     {
-      "domain": "roblox.ly",
-      "count": 4
-     },
-     {
-      "domain": "supportsite.help",
-      "count": 3
-     },
-     {
-      "domain": "dyh6i3ce966e.id.wasmer.app",
+      "domain": "allegrolokalnie.dk-oferta75438.sbs",
       "count": 2
      },
      {
-      "domain": "robiox.com.gr",
+      "domain": "bet83064.com",
       "count": 2
      },
      {
-      "domain": "test-fta.transsoft.dk",
+      "domain": "divya487988.github.io",
+      "count": 2
+     },
+     {
+      "domain": "fdsfsdfsfd-dfdsf.pages.dev",
+      "count": 2
+     },
+     {
+      "domain": "g5.lu",
+      "count": 2
+     },
+     {
+      "domain": "r.oblox.com.et",
       "count": 2
      }
     ]
@@ -131,20 +211,10 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 5099,
-    "critical_7d": 78,
-    "high_7d": 374,
+    "published_7d": 5669,
+    "critical_7d": 94,
+    "high_7d": 335,
     "critical_list": [
-     {
-      "cve": "CVE-2026-137721",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-137724",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-138223",
       "score": 10.0,
@@ -156,32 +226,42 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-134963",
+      "cve": "CVE-2026-137180",
       "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-137738",
+      "cve": "CVE-2026-124294",
       "score": 9.8,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-135933",
+      "cve": "CVE-2026-120361",
       "score": 9.8,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-134994",
+      "cve": "CVE-2026-120362",
       "score": 9.8,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-129817",
+      "cve": "CVE-2026-112162",
       "score": 9.8,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-136115",
+      "cve": "CVE-2026-80257",
+      "score": 9.8,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-89194",
+      "score": 9.8,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-90625",
       "score": 9.8,
       "severity": "CRITICAL"
      }
