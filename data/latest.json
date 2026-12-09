@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-08T13:29:31Z",
- "date": "2026-12-08",
+ "generatedAt": "2026-12-09T15:09:56Z",
+ "date": "2026-12-09",
  "ok_sources": 6,
  "sources": {
   "infocon": {
@@ -18,66 +18,73 @@
     "top": [
      {
       "rank": 1,
-      "port": "443",
-      "records": 29851,
-      "targets": 92,
-      "sources": 1695
+      "port": "22",
+      "records": 350993,
+      "targets": 280,
+      "sources": 5452
+     },
+     {
+      "rank": 2,
+      "port": "23",
+      "records": 209508,
+      "targets": 272,
+      "sources": 5103
      },
      {
       "rank": 3,
-      "port": "22",
-      "records": 13061,
-      "targets": 87,
-      "sources": 1345
+      "port": "443",
+      "records": 97504,
+      "targets": 255,
+      "sources": 5532
      },
      {
       "rank": 4,
-      "port": "53",
-      "records": 7070,
-      "targets": 71,
-      "sources": 407
+      "port": "2222",
+      "records": 75622,
+      "targets": 260,
+      "sources": 3647
      },
      {
       "rank": 5,
-      "port": "23",
-      "records": 6953,
-      "targets": 84,
-      "sources": 1681
+      "port": "8080",
+      "records": 58920,
+      "targets": 257,
+      "sources": 2442
      },
      {
       "rank": 6,
-      "port": "9200",
-      "records": 6761,
-      "targets": 86,
-      "sources": 371
+      "port": "80",
+      "records": 54637,
+      "targets": 242,
+      "sources": 3277
      },
      {
       "rank": 7,
-      "port": "465",
-      "records": 4137,
-      "targets": 77,
-      "sources": 706
+      "port": "123",
+      "records": 50869,
+      "targets": 226,
+      "sources": 1565
      },
      {
       "rank": 8,
-      "port": "80",
-      "records": 3826,
-      "targets": 63,
-      "sources": 758
+      "port": "8000",
+      "records": 49280,
+      "targets": 253,
+      "sources": 2146
      },
      {
       "rank": 9,
-      "port": "445",
-      "records": 3672,
-      "targets": 56,
-      "sources": 1048
+      "port": "2323",
+      "records": 47435,
+      "targets": 230,
+      "sources": 621
      },
      {
       "rank": 10,
-      "port": "587",
-      "records": 2964,
-      "targets": 60,
-      "sources": 414
+      "port": "9000",
+      "records": 45512,
+      "targets": 255,
+      "sources": 1637
      }
     ]
    }
@@ -88,7 +95,7 @@
    "data": {
     "total": 1815,
     "new_7d": 5,
-    "released": "2026-12-07T17:52:49.0146Z",
+    "released": "2026-12-08T17:37:16.9325Z",
     "recent": [
      {
       "cve": "CVE-2026-145693",
@@ -158,36 +165,36 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "metamask-docs-fbv47wj26-consensys-ddffed67.vercel.app",
-      "count": 5
-     },
-     {
-      "domain": "bip-39.xyz",
+      "domain": "roblox.com.gr",
       "count": 3
      },
      {
-      "domain": "roblox.com.ss",
-      "count": 3
-     },
-     {
-      "domain": "usc1.contabostorage.com",
-      "count": 3
-     },
-     {
-      "domain": "accounts.mailstatusquo.com",
+      "domain": "bitmrrtlogivr.gitbook.io",
       "count": 2
      },
      {
-      "domain": "bijageeclaphe.beget.app",
+      "domain": "envio.whf.bz",
       "count": 2
      },
      {
-      "domain": "gmniicinlogxn.gitbook.io",
+      "domain": "illustror.ink",
       "count": 2
      },
      {
-      "domain": "implementation-tasks-28eb.s2294.workers.dev",
+      "domain": "rgcstr.click",
       "count": 2
+     },
+     {
+      "domain": "05056-xti-9vfm-2onmy-02122026-aa.pages.dev",
+      "count": 1
+     },
+     {
+      "domain": "0blr7-d45-sbah-cdulh-07122026-aa.pages.dev",
+      "count": 1
+     },
+     {
+      "domain": "0c9ii-0lc-no5l-jcky8-02122026-aa.pages.dev",
+      "count": 1
      }
     ]
    }
@@ -196,25 +203,10 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 5089,
-    "critical_7d": 105,
-    "high_7d": 598,
+    "published_7d": 6394,
+    "critical_7d": 103,
+    "high_7d": 574,
     "critical_list": [
-     {
-      "cve": "CVE-2026-137285",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-137286",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-85259",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-138716",
       "score": 10.0,
@@ -236,17 +228,32 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-137287",
-      "score": 9.9,
+      "cve": "CVE-2026-133300",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-137288",
-      "score": 9.9,
+      "cve": "CVE-2026-130609",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
       "cve": "CVE-2026-115550",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-115555",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-18919",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-19214",
       "score": 9.9,
       "severity": "CRITICAL"
      }
