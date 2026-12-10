@@ -1,13 +1,13 @@
 {
- "generatedAt": "2026-12-09T15:09:56Z",
- "date": "2026-12-09",
+ "generatedAt": "2026-12-10T17:01:50Z",
+ "date": "2026-12-10",
  "ok_sources": 6,
  "sources": {
   "infocon": {
    "label": "SANS ISC 威胁等级",
    "status": "ok",
    "data": {
-    "level": "green"
+    "level": "yellow"
    }
   },
   "scan_pressure": {
@@ -19,72 +19,72 @@
      {
       "rank": 1,
       "port": "22",
-      "records": 350993,
-      "targets": 280,
-      "sources": 5452
+      "records": 480493,
+      "targets": 283,
+      "sources": 12043
      },
      {
       "rank": 2,
       "port": "23",
-      "records": 209508,
-      "targets": 272,
-      "sources": 5103
+      "records": 313757,
+      "targets": 270,
+      "sources": 7037
      },
      {
       "rank": 3,
-      "port": "443",
-      "records": 97504,
-      "targets": 255,
-      "sources": 5532
+      "port": "80",
+      "records": 213259,
+      "targets": 260,
+      "sources": 8366
      },
      {
       "rank": 4,
-      "port": "2222",
-      "records": 75622,
-      "targets": 260,
-      "sources": 3647
+      "port": "443",
+      "records": 205512,
+      "targets": 301,
+      "sources": 8752
      },
      {
       "rank": 5,
-      "port": "8080",
-      "records": 58920,
-      "targets": 257,
-      "sources": 2442
+      "port": "8000",
+      "records": 171221,
+      "targets": 272,
+      "sources": 2759
      },
      {
       "rank": 6,
-      "port": "80",
-      "records": 54637,
-      "targets": 242,
-      "sources": 3277
+      "port": "8080",
+      "records": 167210,
+      "targets": 267,
+      "sources": 3827
      },
      {
       "rank": 7,
-      "port": "123",
-      "records": 50869,
-      "targets": 226,
-      "sources": 1565
+      "port": "2222",
+      "records": 142379,
+      "targets": 265,
+      "sources": 4945
      },
      {
       "rank": 8,
-      "port": "8000",
-      "records": 49280,
+      "port": "9000",
+      "records": 132271,
       "targets": 253,
-      "sources": 2146
+      "sources": 2240
      },
      {
       "rank": 9,
-      "port": "2323",
-      "records": 47435,
-      "targets": 230,
-      "sources": 621
+      "port": "53",
+      "records": 131593,
+      "targets": 229,
+      "sources": 2386
      },
      {
       "rank": 10,
-      "port": "9000",
-      "records": 45512,
-      "targets": 255,
-      "sources": 1637
+      "port": "7547",
+      "records": 101177,
+      "targets": 228,
+      "sources": 1401
      }
     ]
    }
@@ -93,10 +93,82 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1815,
-    "new_7d": 5,
-    "released": "2026-12-08T17:37:16.9325Z",
+    "total": 1824,
+    "new_7d": 13,
+    "released": "2026-12-10T16:22:50.0671Z",
     "recent": [
+     {
+      "cve": "CVE-2026-136858",
+      "vendor": "JetBrains",
+      "product": "TeamCity",
+      "added": "2026-12-10",
+      "ransomware": false,
+      "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerab"
+     },
+     {
+      "cve": "CVE-2026-147577",
+      "vendor": "Fortinet",
+      "product": "FortiAnalyzer and FortiManager",
+      "added": "2026-12-10",
+      "ransomware": false,
+      "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows"
+     },
+     {
+      "cve": "CVE-2026-0342",
+      "vendor": "Palo Alto Networks",
+      "product": "PAN-OS",
+      "added": "2026-12-10",
+      "ransomware": false,
+      "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability"
+     },
+     {
+      "cve": "CVE-2026-23871",
+      "vendor": "Meta Platforms",
+      "product": "WhatsApp",
+      "added": "2026-12-09",
+      "ransomware": false,
+      "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's devi"
+     },
+     {
+      "cve": "CVE-2026-52910",
+      "vendor": "Linux",
+      "product": "Kernel",
+      "added": "2026-12-09",
+      "ransomware": false,
+      "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronizatio"
+     },
+     {
+      "cve": "CVE-2026-142748",
+      "vendor": "Microsoft",
+      "product": ".NET Framework",
+      "added": "2026-12-09",
+      "ransomware": false,
+      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation "
+     },
+     {
+      "cve": "CVE-2026-145717",
+      "vendor": "F5",
+      "product": "BIG-IP APM",
+      "added": "2026-12-09",
+      "ransomware": false,
+      "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamical"
+     },
+     {
+      "cve": "CVE-2026-144435",
+      "vendor": "F5",
+      "product": "AI Guardrails and Red Team",
+      "added": "2026-12-09",
+      "ransomware": false,
+      "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When confi"
+     },
+     {
+      "cve": "CVE-2026-131530",
+      "vendor": "Cisco",
+      "product": "Secure Email Gateway",
+      "added": "2026-12-09",
+      "ransomware": false,
+      "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directi"
+     },
      {
       "cve": "CVE-2026-145693",
       "vendor": "Microsoft",
@@ -104,38 +176,6 @@
       "added": "2026-12-07",
       "ransomware": false,
       "desc": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vu"
-     },
-     {
-      "cve": "CVE-2026-139934",
-      "vendor": "Microsoft",
-      "product": "Azure API Management (APIM)",
-      "added": "2026-12-04",
-      "ransomware": false,
-      "desc": "Microsoft Azure API Management contains an incorrect authorization vulnerability that allows an unau"
-     },
-     {
-      "cve": "CVE-2026-80325",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "added": "2026-12-04",
-      "ransomware": false,
-      "desc": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerabilit"
-     },
-     {
-      "cve": "CVE-2026-80326",
-      "vendor": "Ping Identity",
-      "product": "PingIDM",
-      "added": "2026-12-04",
-      "ransomware": false,
-      "desc": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a l"
-     },
-     {
-      "cve": "CVE-2026-87887",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "added": "2026-12-03",
-      "ransomware": false,
-      "desc": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect a"
      }
     ]
    }
@@ -165,36 +205,36 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "roblox.com.gr",
-      "count": 3
-     },
-     {
-      "domain": "bitmrrtlogivr.gitbook.io",
+      "domain": "accounts.teknorit.com",
       "count": 2
      },
      {
-      "domain": "envio.whf.bz",
+      "domain": "desaperu.com",
       "count": 2
      },
      {
-      "domain": "illustror.ink",
+      "domain": "ebaymclaren-austin.eventshouse.app",
       "count": 2
      },
      {
-      "domain": "rgcstr.click",
+      "domain": "googledatalogin.github.io",
       "count": 2
      },
      {
-      "domain": "05056-xti-9vfm-2onmy-02122026-aa.pages.dev",
-      "count": 1
+      "domain": "heyitsmevpsbro.com",
+      "count": 2
      },
      {
-      "domain": "0blr7-d45-sbah-cdulh-07122026-aa.pages.dev",
-      "count": 1
+      "domain": "td.onlinesecureportal.com",
+      "count": 2
      },
      {
-      "domain": "0c9ii-0lc-no5l-jcky8-02122026-aa.pages.dev",
-      "count": 1
+      "domain": "track.assistance-ui.info",
+      "count": 2
+     },
+     {
+      "domain": "www.roblox.com.ss",
+      "count": 2
      }
     ]
    }
@@ -203,30 +243,10 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 6394,
-    "critical_7d": 103,
-    "high_7d": 574,
+    "published_7d": 6961,
+    "critical_7d": 109,
+    "high_7d": 640,
     "critical_list": [
-     {
-      "cve": "CVE-2026-138716",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-138718",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-141353",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-13136",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-133300",
       "score": 10.0,
@@ -238,23 +258,43 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-115550",
+      "cve": "CVE-2026-145650",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-145672",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-45262",
       "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-115555",
+      "cve": "CVE-2026-77526",
       "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-18919",
-      "score": 9.9,
+      "cve": "CVE-2026-129475",
+      "score": 9.8,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-19214",
-      "score": 9.9,
+      "cve": "CVE-2026-18168",
+      "score": 9.8,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-108183",
+      "score": 9.8,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-139934",
+      "score": 9.8,
       "severity": "CRITICAL"
      }
     ]
