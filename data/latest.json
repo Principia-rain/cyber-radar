@@ -1,102 +1,36 @@
 {
- "generatedAt": "2026-12-11T18:26:54Z",
- "date": "2026-12-11",
- "ok_sources": 6,
+ "generatedAt": "2026-12-12T17:04:51Z",
+ "date": "2026-12-12",
+ "ok_sources": 5,
  "sources": {
   "infocon": {
    "label": "SANS ISC 威胁等级",
    "status": "ok",
    "data": {
-    "level": "yellow"
+    "level": "green"
    }
   },
   "scan_pressure": {
    "label": "全球端口扫描压力",
-   "status": "ok",
-   "data": {
-    "source": "SANS ISC",
-    "top": [
-     {
-      "rank": 1,
-      "port": "22",
-      "records": 283777,
-      "targets": 281,
-      "sources": 6615
-     },
-     {
-      "rank": 2,
-      "port": "2222",
-      "records": 228038,
-      "targets": 262,
-      "sources": 4327
-     },
-     {
-      "rank": 3,
-      "port": "80",
-      "records": 166137,
-      "targets": 251,
-      "sources": 5713
-     },
-     {
-      "rank": 4,
-      "port": "8080",
-      "records": 149230,
-      "targets": 266,
-      "sources": 3498
-     },
-     {
-      "rank": 5,
-      "port": "23",
-      "records": 148376,
-      "targets": 266,
-      "sources": 5589
-     },
-     {
-      "rank": 6,
-      "port": "8000",
-      "records": 130358,
-      "targets": 266,
-      "sources": 2510
-     },
-     {
-      "rank": 7,
-      "port": "9000",
-      "records": 114314,
-      "targets": 247,
-      "sources": 1696
-     },
-     {
-      "rank": 8,
-      "port": "443",
-      "records": 113321,
-      "targets": 261,
-      "sources": 5705
-     },
-     {
-      "rank": 9,
-      "port": "7547",
-      "records": 88919,
-      "targets": 217,
-      "sources": 1146
-     },
-     {
-      "rank": 10,
-      "port": "5555",
-      "records": 69663,
-      "targets": 252,
-      "sources": 1253
-     }
-    ]
-   }
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "kev": {
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1825,
-    "new_7d": 11,
-    "released": "2026-12-10T20:48:33.5411Z",
+    "total": 1826,
+    "new_7d": 12,
+    "released": "2026-12-11T20:18:40.5654Z",
     "recent": [
+     {
+      "cve": "CVE-2026-140097",
+      "vendor": "Vite",
+      "product": "Vite",
+      "added": "2026-12-11",
+      "ransomware": false,
+      "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticate"
+     },
      {
       "cve": "CVE-2026-136858",
       "vendor": "JetBrains",
@@ -168,14 +102,6 @@
       "added": "2026-12-09",
       "ransomware": false,
       "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When confi"
-     },
-     {
-      "cve": "CVE-2026-131530",
-      "vendor": "Cisco",
-      "product": "Secure Email Gateway",
-      "added": "2026-12-09",
-      "ransomware": false,
-      "desc": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directi"
      }
     ]
    }
@@ -205,36 +131,36 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "obn-cleak-arthik.pages.dev",
-      "count": 10
+      "domain": "norton-dmv.pages.dev",
+      "count": 16
      },
      {
-      "domain": "happiness.com.ar",
+      "domain": "printer-care.pages.dev",
+      "count": 8
+     },
+     {
+      "domain": "track.assistance-ui.info",
+      "count": 3
+     },
+     {
+      "domain": "web-nickkoutrelakos-eco-178-unblock-permissioned-f27a9b-uniswap.vercel.app",
+      "count": 3
+     },
+     {
+      "domain": "www.roblox.com.ss",
+      "count": 3
+     },
+     {
+      "domain": "benchmarking-industry-620c.s2333.workers.dev",
       "count": 2
      },
      {
-      "domain": "006c9-h6o-y3ka-yjwsr-09122026-aa.pages.dev",
-      "count": 1
+      "domain": "deviantart.091276.com",
+      "count": 2
      },
      {
-      "domain": "00rtg-yn2-8nw4-ii2r9-09122026-aa.pages.dev",
-      "count": 1
-     },
-     {
-      "domain": "0bsxc-gh7-r6uq-ok7kd-10122026-aa.pages.dev",
-      "count": 1
-     },
-     {
-      "domain": "0dmdv-fq7-0vqd-i40ne-09122026-aa.pages.dev",
-      "count": 1
-     },
-     {
-      "domain": "0f29e-5n5-z267-ic7lq-10122026-aa.pages.dev",
-      "count": 1
-     },
-     {
-      "domain": "0n48w-p4s-tp1v-mnwhs-09122026-aa.pages.dev",
-      "count": 1
+      "domain": "eg1xbet.com",
+      "count": 2
      }
     ]
    }
@@ -243,9 +169,9 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 6809,
-    "critical_7d": 142,
-    "high_7d": 670,
+    "published_7d": 6296,
+    "critical_7d": 153,
+    "high_7d": 803,
     "critical_list": [
      {
       "cve": "CVE-2026-145650",
