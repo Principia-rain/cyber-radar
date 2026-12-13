@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-12T17:04:51Z",
- "date": "2026-12-12",
- "ok_sources": 5,
+ "generatedAt": "2026-12-13T16:18:39Z",
+ "date": "2026-12-13",
+ "ok_sources": 6,
  "sources": {
   "infocon": {
    "label": "SANS ISC 威胁等级",
@@ -12,8 +12,82 @@
   },
   "scan_pressure": {
    "label": "全球端口扫描压力",
-   "status": "error",
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "status": "ok",
+   "data": {
+    "source": "SANS ISC",
+    "top": [
+     {
+      "rank": 1,
+      "port": "22",
+      "records": 281542,
+      "targets": 284,
+      "sources": 8915
+     },
+     {
+      "rank": 2,
+      "port": "23",
+      "records": 213219,
+      "targets": 271,
+      "sources": 6479
+     },
+     {
+      "rank": 3,
+      "port": "8080",
+      "records": 168628,
+      "targets": 272,
+      "sources": 4099
+     },
+     {
+      "rank": 4,
+      "port": "80",
+      "records": 164164,
+      "targets": 268,
+      "sources": 7675
+     },
+     {
+      "rank": 5,
+      "port": "443",
+      "records": 144873,
+      "targets": 269,
+      "sources": 5835
+     },
+     {
+      "rank": 6,
+      "port": "8000",
+      "records": 143300,
+      "targets": 272,
+      "sources": 2669
+     },
+     {
+      "rank": 7,
+      "port": "2222",
+      "records": 142937,
+      "targets": 267,
+      "sources": 3340
+     },
+     {
+      "rank": 8,
+      "port": "9000",
+      "records": 129670,
+      "targets": 260,
+      "sources": 2136
+     },
+     {
+      "rank": 9,
+      "port": "7547",
+      "records": 97889,
+      "targets": 225,
+      "sources": 1573
+     },
+     {
+      "rank": 10,
+      "port": "51413",
+      "records": 83591,
+      "targets": 40,
+      "sources": 1596
+     }
+    ]
+   }
   },
   "kev": {
    "label": "CISA KEV 在野利用漏洞",
@@ -131,35 +205,35 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "norton-dmv.pages.dev",
-      "count": 16
-     },
-     {
       "domain": "printer-care.pages.dev",
       "count": 8
      },
      {
       "domain": "track.assistance-ui.info",
-      "count": 3
+      "count": 5
+     },
+     {
+      "domain": "norton-dmv.pages.dev",
+      "count": 4
      },
      {
       "domain": "web-nickkoutrelakos-eco-178-unblock-permissioned-f27a9b-uniswap.vercel.app",
+      "count": 4
+     },
+     {
+      "domain": "www.roblox.com.pt",
+      "count": 4
+     },
+     {
+      "domain": "ig.darklabs.2bd.net",
       "count": 3
      },
      {
-      "domain": "www.roblox.com.ss",
-      "count": 3
-     },
-     {
-      "domain": "benchmarking-industry-620c.s2333.workers.dev",
+      "domain": "321.vip.utohuut.icu",
       "count": 2
      },
      {
-      "domain": "deviantart.091276.com",
-      "count": 2
-     },
-     {
-      "domain": "eg1xbet.com",
+      "domain": "908.vip.utohuut.icu",
       "count": 2
      }
     ]
@@ -169,20 +243,10 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 6296,
-    "critical_7d": 153,
-    "high_7d": 803,
+    "published_7d": 6354,
+    "critical_7d": 139,
+    "high_7d": 827,
     "critical_list": [
-     {
-      "cve": "CVE-2026-145650",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-145672",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-125690",
       "score": 10.0,
@@ -220,6 +284,16 @@
      },
      {
       "cve": "CVE-2026-129560",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-129561",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-120164",
       "score": 10.0,
       "severity": "CRITICAL"
      }
