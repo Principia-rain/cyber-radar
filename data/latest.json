@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-14T17:45:37Z",
- "date": "2026-12-14",
+ "generatedAt": "2026-12-15T21:55:11Z",
+ "date": "2026-12-15",
  "ok_sources": 6,
  "sources": {
   "infocon": {
@@ -18,73 +18,73 @@
     "top": [
      {
       "rank": 1,
-      "port": "23",
-      "records": 695463,
+      "port": "22",
+      "records": 254088,
       "targets": 281,
-      "sources": 8522
+      "sources": 7562
      },
      {
       "rank": 2,
-      "port": "22",
-      "records": 335876,
-      "targets": 295,
-      "sources": 10893
+      "port": "23",
+      "records": 252539,
+      "targets": 274,
+      "sources": 5636
      },
      {
       "rank": 3,
-      "port": "80",
-      "records": 256458,
+      "port": "8080",
+      "records": 131017,
       "targets": 265,
-      "sources": 10114
+      "sources": 3743
      },
      {
       "rank": 4,
-      "port": "8080",
-      "records": 233721,
-      "targets": 276,
-      "sources": 4702
+      "port": "2222",
+      "records": 122460,
+      "targets": 265,
+      "sources": 5102
      },
      {
       "rank": 5,
-      "port": "2222",
-      "records": 178635,
-      "targets": 275,
-      "sources": 6359
+      "port": "8000",
+      "records": 117161,
+      "targets": 264,
+      "sources": 2451
      },
      {
       "rank": 6,
-      "port": "8000",
-      "records": 172109,
-      "targets": 281,
-      "sources": 3301
+      "port": "80",
+      "records": 114442,
+      "targets": 242,
+      "sources": 5891
      },
      {
       "rank": 7,
       "port": "9000",
-      "records": 162104,
-      "targets": 261,
-      "sources": 2639
+      "records": 104741,
+      "targets": 244,
+      "sources": 1681
      },
      {
       "rank": 8,
-      "port": "443",
-      "records": 159955,
-      "targets": 341,
-      "sources": 5725
+      "port": "7547",
+      "records": 80589,
+      "targets": 231,
+      "sources": 1295
      },
      {
       "rank": 9,
-      "port": "7547",
-      "records": 116767,
-      "targets": 236,
-      "sources": 1904
+      "port": "443",
+      "records": 71186,
+      "targets": 262,
+      "sources": 4131
      },
      {
       "rank": 10,
       "port": "5555",
-      "records": 97278,
-      "targets": 261,
-      "sources": 1739
+      "records": 60248,
+      "targets": 246,
+      "sources": 1174
      }
     ]
    }
@@ -93,10 +93,26 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1826,
-    "new_7d": 11,
-    "released": "2026-12-11T20:18:40.5654Z",
+    "total": 1828,
+    "new_7d": 13,
+    "released": "2026-12-15T17:48:53.3599Z",
     "recent": [
+     {
+      "cve": "CVE-2026-142119",
+      "vendor": "ONLYOFFICE",
+      "product": "Workspace",
+      "added": "2026-12-15",
+      "ransomware": false,
+      "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Lin"
+     },
+     {
+      "cve": "CVE-2026-123903",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter Server",
+      "added": "2026-12-15",
+      "ransomware": false,
+      "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory"
+     },
      {
       "cve": "CVE-2026-140097",
       "vendor": "Vite",
@@ -160,22 +176,6 @@
       "added": "2026-12-09",
       "ransomware": true,
       "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation "
-     },
-     {
-      "cve": "CVE-2026-145717",
-      "vendor": "F5",
-      "product": "BIG-IP APM",
-      "added": "2026-12-09",
-      "ransomware": false,
-      "desc": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamical"
-     },
-     {
-      "cve": "CVE-2026-144435",
-      "vendor": "F5",
-      "product": "AI Guardrails and Red Team",
-      "added": "2026-12-09",
-      "ransomware": false,
-      "desc": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When confi"
      }
     ]
    }
@@ -205,35 +205,35 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "suomi.changjingstudio.no",
-      "count": 19
-     },
-     {
-      "domain": "perdium-aegion-uniswap-clone-7b5921.pages.dev",
-      "count": 10
-     },
-     {
-      "domain": "demolition-man-demos-2lxuuehvk-ammars-projects-69188cbd.vercel.app",
-      "count": 8
-     },
-     {
-      "domain": "robiox.com.gr",
-      "count": 3
-     },
-     {
-      "domain": "roblox.com.ss",
-      "count": 3
-     },
-     {
-      "domain": "trc4r.cam",
-      "count": 3
+      "domain": "redtiger-www-americanexpress-com.mybcgam.com",
+      "count": 11
      },
      {
       "domain": "www.roblox.com.ss",
+      "count": 6
+     },
+     {
+      "domain": "97zz2.sazivann.at",
       "count": 3
      },
      {
-      "domain": "bet63-76.com",
+      "domain": "deviantart.7653738.cfd",
+      "count": 3
+     },
+     {
+      "domain": "choto.co",
+      "count": 2
+     },
+     {
+      "domain": "help-ledger-live-loginwallet-suppor.vercel.app",
+      "count": 2
+     },
+     {
+      "domain": "redtiger-www-americanexpress-ae.mybcgam.com",
+      "count": 2
+     },
+     {
+      "domain": "testpage-9y5.pages.dev",
       "count": 2
      }
     ]
@@ -243,58 +243,58 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 5990,
-    "critical_7d": 124,
-    "high_7d": 1084,
+    "published_7d": 4671,
+    "critical_7d": 204,
+    "high_7d": 747,
     "critical_list": [
      {
-      "cve": "CVE-2026-97388",
+      "cve": "CVE-2026-118044",
       "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-96783",
-      "score": 10.0,
+      "cve": "CVE-2026-128839",
+      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-96784",
-      "score": 10.0,
+      "cve": "CVE-2026-144060",
+      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-120171",
-      "score": 10.0,
+      "cve": "CVE-2026-124957",
+      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-129558",
-      "score": 10.0,
+      "cve": "CVE-2026-83824",
+      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-129559",
-      "score": 10.0,
+      "cve": "CVE-2026-84454",
+      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-129560",
-      "score": 10.0,
+      "cve": "CVE-2026-126674",
+      "score": 9.8,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-129561",
-      "score": 10.0,
+      "cve": "CVE-2026-140900",
+      "score": 9.8,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-120164",
-      "score": 10.0,
+      "cve": "CVE-2026-86329",
+      "score": 9.8,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-146998",
-      "score": 10.0,
+      "cve": "CVE-2026-146629",
+      "score": 9.8,
       "severity": "CRITICAL"
      }
     ]
