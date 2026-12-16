@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-15T21:55:11Z",
- "date": "2026-12-15",
+ "generatedAt": "2026-12-16T13:37:19Z",
+ "date": "2026-12-16",
  "ok_sources": 6,
  "sources": {
   "infocon": {
@@ -19,72 +19,72 @@
      {
       "rank": 1,
       "port": "22",
-      "records": 254088,
-      "targets": 281,
-      "sources": 7562
+      "records": 228960,
+      "targets": 275,
+      "sources": 5940
      },
      {
       "rank": 2,
       "port": "23",
-      "records": 252539,
-      "targets": 274,
-      "sources": 5636
+      "records": 171615,
+      "targets": 272,
+      "sources": 5507
      },
      {
       "rank": 3,
       "port": "8080",
-      "records": 131017,
-      "targets": 265,
-      "sources": 3743
+      "records": 129754,
+      "targets": 259,
+      "sources": 3034
      },
      {
       "rank": 4,
       "port": "2222",
-      "records": 122460,
-      "targets": 265,
-      "sources": 5102
+      "records": 114258,
+      "targets": 268,
+      "sources": 3510
      },
      {
       "rank": 5,
       "port": "8000",
-      "records": 117161,
-      "targets": 264,
-      "sources": 2451
+      "records": 105876,
+      "targets": 263,
+      "sources": 2136
      },
      {
       "rank": 6,
       "port": "80",
-      "records": 114442,
-      "targets": 242,
-      "sources": 5891
+      "records": 100483,
+      "targets": 244,
+      "sources": 5033
      },
      {
       "rank": 7,
       "port": "9000",
-      "records": 104741,
-      "targets": 244,
-      "sources": 1681
+      "records": 97097,
+      "targets": 247,
+      "sources": 1553
      },
      {
       "rank": 8,
       "port": "7547",
-      "records": 80589,
-      "targets": 231,
-      "sources": 1295
+      "records": 77269,
+      "targets": 229,
+      "sources": 1225
      },
      {
       "rank": 9,
       "port": "443",
-      "records": 71186,
-      "targets": 262,
-      "sources": 4131
+      "records": 70003,
+      "targets": 259,
+      "sources": 3922
      },
      {
       "rank": 10,
-      "port": "5555",
-      "records": 60248,
-      "targets": 246,
-      "sources": 1174
+      "port": "2323",
+      "records": 58212,
+      "targets": 225,
+      "sources": 969
      }
     ]
    }
@@ -94,7 +94,7 @@
    "status": "ok",
    "data": {
     "total": 1828,
-    "new_7d": 13,
+    "new_7d": 7,
     "released": "2026-12-15T17:48:53.3599Z",
     "recent": [
      {
@@ -152,30 +152,6 @@
       "added": "2026-12-10",
       "ransomware": false,
       "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equiva"
-     },
-     {
-      "cve": "CVE-2026-23871",
-      "vendor": "Meta Platforms",
-      "product": "WhatsApp",
-      "added": "2026-12-09",
-      "ransomware": false,
-      "desc": "Meta Platforms WhatsApp contains an improper input validation that could have caused a target's devi"
-     },
-     {
-      "cve": "CVE-2026-52910",
-      "vendor": "Linux",
-      "product": "Kernel",
-      "added": "2026-12-09",
-      "ransomware": false,
-      "desc": "Linux Kernel contains a race condition in the BPF reuseport mechanism due to improper synchronizatio"
-     },
-     {
-      "cve": "CVE-2026-142748",
-      "vendor": "Microsoft",
-      "product": ".NET Framework",
-      "added": "2026-12-09",
-      "ransomware": true,
-      "desc": "Microsoft .NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation "
      }
     ]
    }
@@ -205,35 +181,35 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "redtiger-www-americanexpress-com.mybcgam.com",
-      "count": 11
+      "domain": "myscore.secure-scores.co",
+      "count": 15
+     },
+     {
+      "domain": "neew-recoovery.id-id.net",
+      "count": 10
+     },
+     {
+      "domain": "17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
+      "count": 3
      },
      {
       "domain": "www.roblox.com.ss",
-      "count": 6
-     },
-     {
-      "domain": "97zz2.sazivann.at",
       "count": 3
      },
      {
-      "domain": "deviantart.7653738.cfd",
-      "count": 3
-     },
-     {
-      "domain": "choto.co",
+      "domain": "canadadaddadadadaa.github.io",
       "count": 2
      },
      {
-      "domain": "help-ledger-live-loginwallet-suppor.vercel.app",
+      "domain": "ew-uniswap.vercel.app",
       "count": 2
      },
      {
-      "domain": "redtiger-www-americanexpress-ae.mybcgam.com",
+      "domain": "f.digitalmaillane.com",
       "count": 2
      },
      {
-      "domain": "testpage-9y5.pages.dev",
+      "domain": "g.nasfilms.com",
       "count": 2
      }
     ]
@@ -243,18 +219,13 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4671,
-    "critical_7d": 204,
-    "high_7d": 747,
+    "published_7d": 4451,
+    "critical_7d": 166,
+    "high_7d": 837,
     "critical_list": [
      {
-      "cve": "CVE-2026-118044",
+      "cve": "CVE-2026-96785",
       "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-128839",
-      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
@@ -278,23 +249,28 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-126674",
-      "score": 9.8,
+      "cve": "CVE-2026-28333",
+      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-140900",
-      "score": 9.8,
+      "cve": "CVE-2026-63631",
+      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-86329",
-      "score": 9.8,
+      "cve": "CVE-2026-93415",
+      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-146629",
-      "score": 9.8,
+      "cve": "CVE-2026-125938",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-136494",
+      "score": 9.9,
       "severity": "CRITICAL"
      }
     ]
