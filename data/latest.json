@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-16T13:37:19Z",
- "date": "2026-12-16",
+ "generatedAt": "2026-12-17T08:40:09Z",
+ "date": "2026-12-17",
  "ok_sources": 6,
  "sources": {
   "infocon": {
@@ -19,72 +19,72 @@
      {
       "rank": 1,
       "port": "22",
-      "records": 228960,
-      "targets": 275,
-      "sources": 5940
+      "records": 19727,
+      "targets": 192,
+      "sources": 656
      },
      {
       "rank": 2,
       "port": "23",
-      "records": 171615,
-      "targets": 272,
-      "sources": 5507
+      "records": 6162,
+      "targets": 161,
+      "sources": 458
      },
      {
       "rank": 3,
-      "port": "8080",
-      "records": 129754,
-      "targets": 259,
-      "sources": 3034
+      "port": "2222",
+      "records": 4190,
+      "targets": 126,
+      "sources": 634
      },
      {
       "rank": 4,
-      "port": "2222",
-      "records": 114258,
-      "targets": 268,
-      "sources": 3510
+      "port": "2323",
+      "records": 3527,
+      "targets": 35,
+      "sources": 39
      },
      {
       "rank": 5,
-      "port": "8000",
-      "records": 105876,
-      "targets": 263,
-      "sources": 2136
+      "port": "80",
+      "records": 3115,
+      "targets": 160,
+      "sources": 391
      },
      {
       "rank": 6,
-      "port": "80",
-      "records": 100483,
-      "targets": 244,
-      "sources": 5033
+      "port": "9000",
+      "records": 2696,
+      "targets": 164,
+      "sources": 270
      },
      {
       "rank": 7,
-      "port": "9000",
-      "records": 97097,
-      "targets": 247,
-      "sources": 1553
+      "port": "8080",
+      "records": 2636,
+      "targets": 146,
+      "sources": 330
      },
      {
       "rank": 8,
-      "port": "7547",
-      "records": 77269,
-      "targets": 229,
-      "sources": 1225
+      "port": "8000",
+      "records": 2381,
+      "targets": 128,
+      "sources": 216
      },
      {
       "rank": 9,
-      "port": "443",
-      "records": 70003,
-      "targets": 259,
-      "sources": 3922
+      "port": "51413",
+      "records": 2203,
+      "targets": 10,
+      "sources": 399
      },
      {
       "rank": 10,
-      "port": "2323",
-      "records": 58212,
-      "targets": 225,
-      "sources": 969
+      "port": "7547",
+      "records": 1819,
+      "targets": 81,
+      "sources": 125
      }
     ]
    }
@@ -93,65 +93,89 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1828,
-    "new_7d": 7,
-    "released": "2026-12-15T17:48:53.3599Z",
+    "total": 1850,
+    "new_7d": 25,
+    "released": "2026-12-16T20:17:57.528Z",
     "recent": [
      {
-      "cve": "CVE-2026-142119",
-      "vendor": "ONLYOFFICE",
-      "product": "Workspace",
-      "added": "2026-12-15",
+      "cve": "CVE-2022-32793",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "added": "2026-12-16",
       "ransomware": false,
-      "desc": "ONLYOFFICE Workspace contains an insufficient verification of data authenticity vulnerability in Lin"
+      "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU "
      },
      {
-      "cve": "CVE-2026-123903",
-      "vendor": "Broadcom",
-      "product": "VMware vCenter Server",
-      "added": "2026-12-15",
+      "cve": "CVE-2022-26771",
+      "vendor": "Apple",
+      "product": "Multiple Products",
+      "added": "2026-12-16",
       "ransomware": false,
-      "desc": "Broadcom VMware vCenter Server contains an improper authentication vulnerability in VMware Directory"
+      "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a ma"
      },
      {
-      "cve": "CVE-2026-140097",
-      "vendor": "Vite",
-      "product": "Vite",
-      "added": "2026-12-11",
+      "cve": "CVE-2024-3157",
+      "vendor": "Google",
+      "product": "Chromium",
+      "added": "2026-12-16",
       "ransomware": false,
-      "desc": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticate"
+      "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may "
      },
      {
-      "cve": "CVE-2026-136858",
-      "vendor": "JetBrains",
-      "product": "TeamCity",
-      "added": "2026-12-10",
+      "cve": "CVE-2026-120017",
+      "vendor": "SAP",
+      "product": "NetWeaver AS ABAP and ABAP Platform",
+      "added": "2026-12-16",
       "ransomware": false,
-      "desc": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerab"
+      "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature "
      },
      {
-      "cve": "CVE-2026-147577",
-      "vendor": "Fortinet",
-      "product": "FortiAnalyzer and FortiManager",
-      "added": "2026-12-10",
+      "cve": "CVE-2025-29927",
+      "vendor": "Vercel",
+      "product": "Next.js",
+      "added": "2026-12-16",
       "ransomware": false,
-      "desc": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows"
+      "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to byp"
      },
      {
-      "cve": "CVE-2026-0342",
-      "vendor": "Palo Alto Networks",
-      "product": "PAN-OS",
-      "added": "2026-12-10",
+      "cve": "CVE-2026-86934",
+      "vendor": "Claris",
+      "product": "FileMaker Server",
+      "added": "2026-12-16",
       "ransomware": false,
-      "desc": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability"
+      "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request co"
      },
      {
-      "cve": "CVE-2026-105519",
-      "vendor": "Microsoft",
-      "product": "Windows",
-      "added": "2026-12-10",
+      "cve": "CVE-2026-58072",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "added": "2026-12-16",
       "ransomware": false,
-      "desc": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equiva"
+      "desc": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker "
+     },
+     {
+      "cve": "CVE-2026-58073",
+      "vendor": "Veeam",
+      "product": "Service Provider Console",
+      "added": "2026-12-16",
+      "ransomware": false,
+      "desc": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel "
+     },
+     {
+      "cve": "CVE-2026-41225",
+      "vendor": "F5",
+      "product": "BIG-IP",
+      "added": "2026-12-16",
+      "ransomware": false,
+      "desc": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could all"
+     },
+     {
+      "cve": "CVE-2025-54249",
+      "vendor": "Adobe",
+      "product": "Experience Manager",
+      "added": "2026-12-16",
+      "ransomware": false,
+      "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low"
      }
     ]
    }
@@ -181,15 +205,23 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "myscore.secure-scores.co",
-      "count": 15
-     },
-     {
       "domain": "neew-recoovery.id-id.net",
       "count": 10
      },
      {
-      "domain": "17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
+      "domain": "nevotechnologies.399202.com",
+      "count": 3
+     },
+     {
+      "domain": "pp.fixonget.com",
+      "count": 3
+     },
+     {
+      "domain": "roblox.com.pt",
+      "count": 3
+     },
+     {
+      "domain": "www.roblox.com.pt",
       "count": 3
      },
      {
@@ -197,19 +229,11 @@
       "count": 3
      },
      {
-      "domain": "canadadaddadadadaa.github.io",
+      "domain": "ebay.zco.mx",
       "count": 2
      },
      {
-      "domain": "ew-uniswap.vercel.app",
-      "count": 2
-     },
-     {
-      "domain": "f.digitalmaillane.com",
-      "count": 2
-     },
-     {
-      "domain": "g.nasfilms.com",
+      "domain": "kucoinnxlogis.gitbook.io",
       "count": 2
      }
     ]
@@ -219,9 +243,9 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4451,
-    "critical_7d": 166,
-    "high_7d": 837,
+    "published_7d": 4439,
+    "critical_7d": 193,
+    "high_7d": 773,
     "critical_list": [
      {
       "cve": "CVE-2026-96785",
@@ -229,23 +253,8 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-144060",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-124957",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-83824",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-84454",
-      "score": 9.9,
+      "cve": "CVE-2026-13403",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
@@ -270,6 +279,21 @@
      },
      {
       "cve": "CVE-2026-136494",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-136498",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-137009",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-84979",
       "score": 9.9,
       "severity": "CRITICAL"
      }

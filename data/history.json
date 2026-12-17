@@ -548,5 +548,16 @@
   "published_7d": 4451,
   "critical_7d": 166,
   "ok_sources": 6
+ },
+ {
+  "date": "2026-12-17",
+  "infocon": "green",
+  "kev_total": 1850,
+  "kev_new_7d": 25,
+  "c2_ips": 5,
+  "phish_recent": 300,
+  "published_7d": 4439,
+  "critical_7d": 193,
+  "ok_sources": 6
  }
 ]
