@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-17T08:40:09Z",
- "date": "2026-12-17",
+ "generatedAt": "2026-12-18T08:33:22Z",
+ "date": "2026-12-18",
  "ok_sources": 6,
  "sources": {
   "infocon": {
@@ -19,72 +19,72 @@
      {
       "rank": 1,
       "port": "22",
-      "records": 19727,
-      "targets": 192,
-      "sources": 656
+      "records": 38218,
+      "targets": 232,
+      "sources": 1853
      },
      {
       "rank": 2,
-      "port": "23",
-      "records": 6162,
-      "targets": 161,
-      "sources": 458
+      "port": "443",
+      "records": 29380,
+      "targets": 224,
+      "sources": 4877
      },
      {
       "rank": 3,
-      "port": "2222",
-      "records": 4190,
-      "targets": 126,
-      "sources": 634
+      "port": "23",
+      "records": 26052,
+      "targets": 229,
+      "sources": 1260
      },
      {
       "rank": 4,
-      "port": "2323",
-      "records": 3527,
-      "targets": 35,
-      "sources": 39
+      "port": "2222",
+      "records": 18623,
+      "targets": 204,
+      "sources": 1200
      },
      {
       "rank": 5,
-      "port": "80",
-      "records": 3115,
-      "targets": 160,
-      "sources": 391
+      "port": "8080",
+      "records": 17612,
+      "targets": 214,
+      "sources": 1218
      },
      {
       "rank": 6,
-      "port": "9000",
-      "records": 2696,
-      "targets": 164,
-      "sources": 270
+      "port": "80",
+      "records": 17286,
+      "targets": 219,
+      "sources": 1478
      },
      {
       "rank": 7,
-      "port": "8080",
-      "records": 2636,
-      "targets": 146,
-      "sources": 330
+      "port": "8000",
+      "records": 13682,
+      "targets": 208,
+      "sources": 694
      },
      {
       "rank": 8,
-      "port": "8000",
-      "records": 2381,
-      "targets": 128,
-      "sources": 216
+      "port": "16767",
+      "records": 13652,
+      "targets": 5,
+      "sources": 1345
      },
      {
       "rank": 9,
-      "port": "51413",
-      "records": 2203,
-      "targets": 10,
-      "sources": 399
+      "port": "9000",
+      "records": 12186,
+      "targets": 170,
+      "sources": 493
      },
      {
       "rank": 10,
       "port": "7547",
-      "records": 1819,
-      "targets": 81,
-      "sources": 125
+      "records": 9981,
+      "targets": 139,
+      "sources": 299
      }
     ]
    }
@@ -93,10 +93,34 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1850,
-    "new_7d": 25,
-    "released": "2026-12-16T20:17:57.528Z",
+    "total": 1853,
+    "new_7d": 27,
+    "released": "2026-12-17T20:04:47.4534Z",
     "recent": [
+     {
+      "cve": "CVE-2026-151754",
+      "vendor": "Barracuda Networks",
+      "product": "Email Security Gateway (ESG)",
+      "added": "2026-12-17",
+      "ransomware": false,
+      "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an"
+     },
+     {
+      "cve": "CVE-2026-154269",
+      "vendor": "Drupal",
+      "product": "Core",
+      "added": "2026-12-17",
+      "ransomware": false,
+      "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not s"
+     },
+     {
+      "cve": "CVE-2026-133146",
+      "vendor": "Ping Identity",
+      "product": "PingAM",
+      "added": "2026-12-17",
+      "ransomware": false,
+      "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow"
+     },
      {
       "cve": "CVE-2022-32793",
       "vendor": "Apple",
@@ -152,30 +176,6 @@
       "added": "2026-12-16",
       "ransomware": false,
       "desc": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker "
-     },
-     {
-      "cve": "CVE-2026-58073",
-      "vendor": "Veeam",
-      "product": "Service Provider Console",
-      "added": "2026-12-16",
-      "ransomware": false,
-      "desc": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel "
-     },
-     {
-      "cve": "CVE-2026-41225",
-      "vendor": "F5",
-      "product": "BIG-IP",
-      "added": "2026-12-16",
-      "ransomware": false,
-      "desc": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could all"
-     },
-     {
-      "cve": "CVE-2025-54249",
-      "vendor": "Adobe",
-      "product": "Experience Manager",
-      "added": "2026-12-16",
-      "ransomware": false,
-      "desc": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low"
      }
     ]
    }
@@ -205,35 +205,35 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "neew-recoovery.id-id.net",
-      "count": 10
-     },
-     {
-      "domain": "nevotechnologies.399202.com",
-      "count": 3
-     },
-     {
-      "domain": "pp.fixonget.com",
-      "count": 3
-     },
-     {
-      "domain": "roblox.com.pt",
-      "count": 3
-     },
-     {
-      "domain": "www.roblox.com.pt",
-      "count": 3
-     },
-     {
       "domain": "www.roblox.com.ss",
-      "count": 3
+      "count": 4
      },
      {
-      "domain": "ebay.zco.mx",
+      "domain": "byblt.top",
       "count": 2
      },
      {
-      "domain": "kucoinnxlogis.gitbook.io",
+      "domain": "coinedsquareloganm.gitbook.io",
+      "count": 2
+     },
+     {
+      "domain": "crowdergulf.399202.com",
+      "count": 2
+     },
+     {
+      "domain": "kucnnlogxn.gitbook.io",
+      "count": 2
+     },
+     {
+      "domain": "mondayoffm.cyou",
+      "count": 2
+     },
+     {
+      "domain": "robnihodlogie.gitbook.io",
+      "count": 2
+     },
+     {
+      "domain": "tciekn.biz",
       "count": 2
      }
     ]
@@ -243,33 +243,28 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4439,
-    "critical_7d": 193,
-    "high_7d": 773,
+    "published_7d": 4631,
+    "critical_7d": 211,
+    "high_7d": 702,
     "critical_list": [
-     {
-      "cve": "CVE-2026-96785",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-13403",
       "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-28333",
-      "score": 9.9,
+      "cve": "CVE-2026-149353",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-63631",
-      "score": 9.9,
+      "cve": "CVE-2025-33021",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-93415",
-      "score": 9.9,
+      "cve": "CVE-2026-77126",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
@@ -294,6 +289,11 @@
      },
      {
       "cve": "CVE-2026-84979",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-84981",
       "score": 9.9,
       "severity": "CRITICAL"
      }
