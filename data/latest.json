@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-18T08:33:22Z",
- "date": "2026-12-18",
- "ok_sources": 6,
+ "generatedAt": "2026-12-19T08:13:43Z",
+ "date": "2026-12-19",
+ "ok_sources": 5,
  "sources": {
   "infocon": {
    "label": "SANS ISC 威胁等级",
@@ -12,170 +12,96 @@
   },
   "scan_pressure": {
    "label": "全球端口扫描压力",
-   "status": "ok",
-   "data": {
-    "source": "SANS ISC",
-    "top": [
-     {
-      "rank": 1,
-      "port": "22",
-      "records": 38218,
-      "targets": 232,
-      "sources": 1853
-     },
-     {
-      "rank": 2,
-      "port": "443",
-      "records": 29380,
-      "targets": 224,
-      "sources": 4877
-     },
-     {
-      "rank": 3,
-      "port": "23",
-      "records": 26052,
-      "targets": 229,
-      "sources": 1260
-     },
-     {
-      "rank": 4,
-      "port": "2222",
-      "records": 18623,
-      "targets": 204,
-      "sources": 1200
-     },
-     {
-      "rank": 5,
-      "port": "8080",
-      "records": 17612,
-      "targets": 214,
-      "sources": 1218
-     },
-     {
-      "rank": 6,
-      "port": "80",
-      "records": 17286,
-      "targets": 219,
-      "sources": 1478
-     },
-     {
-      "rank": 7,
-      "port": "8000",
-      "records": 13682,
-      "targets": 208,
-      "sources": 694
-     },
-     {
-      "rank": 8,
-      "port": "16767",
-      "records": 13652,
-      "targets": 5,
-      "sources": 1345
-     },
-     {
-      "rank": 9,
-      "port": "9000",
-      "records": 12186,
-      "targets": 170,
-      "sources": 493
-     },
-     {
-      "rank": 10,
-      "port": "7547",
-      "records": 9981,
-      "targets": 139,
-      "sources": 299
-     }
-    ]
-   }
+   "status": "error",
+   "error": "HTTPError: HTTP Error 404: Not Found"
   },
   "kev": {
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1853,
-    "new_7d": 27,
-    "released": "2026-12-17T20:04:47.4534Z",
+    "total": 1861,
+    "new_7d": 37,
+    "released": "2026-12-18T19:46:51.5617Z",
     "recent": [
      {
-      "cve": "CVE-2026-151754",
-      "vendor": "Barracuda Networks",
-      "product": "Email Security Gateway (ESG)",
-      "added": "2026-12-17",
+      "cve": "CVE-2026-152070",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "added": "2026-12-18",
       "ransomware": false,
-      "desc": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an"
+      "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the syste"
      },
      {
-      "cve": "CVE-2026-154269",
-      "vendor": "Drupal",
-      "product": "Core",
-      "added": "2026-12-17",
+      "cve": "CVE-2026-152079",
+      "vendor": "Acronis",
+      "product": "Acronis Backup",
+      "added": "2026-12-18",
       "ransomware": false,
-      "desc": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not s"
+      "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows fo"
      },
      {
-      "cve": "CVE-2026-133146",
-      "vendor": "Ping Identity",
-      "product": "PingAM",
-      "added": "2026-12-17",
+      "cve": "CVE-2026-146888",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "added": "2026-12-18",
       "ransomware": false,
-      "desc": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow"
+      "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated re"
      },
      {
-      "cve": "CVE-2022-32793",
-      "vendor": "Apple",
-      "product": "Multiple Products",
-      "added": "2026-12-16",
+      "cve": "CVE-2026-146879",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "added": "2026-12-18",
       "ransomware": false,
-      "desc": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU "
+      "desc": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Co"
      },
      {
-      "cve": "CVE-2022-26771",
-      "vendor": "Apple",
-      "product": "Multiple Products",
-      "added": "2026-12-16",
+      "cve": "CVE-2026-146868",
+      "vendor": "Mitel",
+      "product": "MiCollab and MiVoice",
+      "added": "2026-12-18",
       "ransomware": false,
-      "desc": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a ma"
+      "desc": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upl"
      },
      {
-      "cve": "CVE-2024-3157",
-      "vendor": "Google",
-      "product": "Chromium",
-      "added": "2026-12-16",
+      "cve": "CVE-2026-146859",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "added": "2026-12-18",
       "ransomware": false,
-      "desc": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may "
+      "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferenci"
      },
      {
-      "cve": "CVE-2026-120017",
-      "vendor": "SAP",
-      "product": "NetWeaver AS ABAP and ABAP Platform",
-      "added": "2026-12-16",
+      "cve": "CVE-2026-146857",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "added": "2026-12-18",
       "ransomware": false,
-      "desc": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature "
+      "desc": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV)"
      },
      {
-      "cve": "CVE-2025-29927",
-      "vendor": "Vercel",
-      "product": "Next.js",
-      "added": "2026-12-16",
+      "cve": "CVE-2026-155117",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "added": "2026-12-18",
       "ransomware": false,
-      "desc": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to byp"
+      "desc": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM"
      },
      {
-      "cve": "CVE-2026-86934",
-      "vendor": "Claris",
-      "product": "FileMaker Server",
-      "added": "2026-12-16",
+      "cve": "CVE-2026-155111",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "added": "2026-12-18",
       "ransomware": false,
-      "desc": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request co"
+      "desc": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in th"
      },
      {
-      "cve": "CVE-2026-58072",
-      "vendor": "Veeam",
-      "product": "Service Provider Console",
-      "added": "2026-12-16",
+      "cve": "CVE-2026-155112",
+      "vendor": "Mitel",
+      "product": "MiCollab",
+      "added": "2026-12-18",
       "ransomware": false,
-      "desc": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker "
+      "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferenci"
      }
     ]
    }
@@ -205,36 +131,36 @@
     "recent": 300,
     "top_domains": [
      {
+      "domain": "supportsite.help",
+      "count": 5
+     },
+     {
       "domain": "www.roblox.com.ss",
       "count": 4
      },
      {
-      "domain": "byblt.top",
+      "domain": "u.to",
+      "count": 3
+     },
+     {
+      "domain": "noahsan83.github.io",
       "count": 2
      },
      {
-      "domain": "coinedsquareloganm.gitbook.io",
+      "domain": "pp.fixonget.com",
       "count": 2
      },
      {
-      "domain": "crowdergulf.399202.com",
+      "domain": "qroblox.com",
       "count": 2
      },
      {
-      "domain": "kucnnlogxn.gitbook.io",
-      "count": 2
+      "domain": "0qmysjtrz9-fbeqzbq3-3535146625-5i0ejh6ei4.pages.dev",
+      "count": 1
      },
      {
-      "domain": "mondayoffm.cyou",
-      "count": 2
-     },
-     {
-      "domain": "robnihodlogie.gitbook.io",
-      "count": 2
-     },
-     {
-      "domain": "tciekn.biz",
-      "count": 2
+      "domain": "121ae3.rialona.at",
+      "count": 1
      }
     ]
    }
@@ -243,9 +169,9 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4631,
-    "critical_7d": 211,
-    "high_7d": 702,
+    "published_7d": 4717,
+    "critical_7d": 194,
+    "high_7d": 680,
     "critical_list": [
      {
       "cve": "CVE-2026-13403",
@@ -268,32 +194,32 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-125938",
+      "cve": "CVE-2026-152979",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-130877",
       "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-136494",
+      "cve": "CVE-2026-151681",
       "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-136498",
+      "cve": "CVE-2026-102440",
       "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-137009",
+      "cve": "CVE-2026-149352",
       "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-84979",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-84981",
+      "cve": "CVE-2026-152749",
       "score": 9.9,
       "severity": "CRITICAL"
      }
