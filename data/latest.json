@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T08:13:43Z",
- "date": "2026-12-19",
+ "generatedAt": "2026-12-20T08:30:04Z",
+ "date": "2026-12-20",
  "ok_sources": 5,
  "sources": {
   "infocon": {
@@ -131,36 +131,36 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "supportsite.help",
-      "count": 5
+      "domain": "www.roblox.com.ss",
+      "count": 6
      },
      {
-      "domain": "www.roblox.com.ss",
-      "count": 4
+      "domain": "8cw12-p3e-hfws-yg7zw-07122026-aa.pages.dev",
+      "count": 3
+     },
+     {
+      "domain": "support121.businesspartnerpage.com",
+      "count": 3
      },
      {
       "domain": "u.to",
       "count": 3
      },
      {
-      "domain": "noahsan83.github.io",
+      "domain": "ficohsahnseguro.vercel.app",
       "count": 2
      },
      {
-      "domain": "pp.fixonget.com",
+      "domain": "id59.business-partner-center.com",
       "count": 2
      },
      {
-      "domain": "qroblox.com",
+      "domain": "ieur9934-work2.pages.dev",
       "count": 2
      },
      {
-      "domain": "0qmysjtrz9-fbeqzbq3-3535146625-5i0ejh6ei4.pages.dev",
-      "count": 1
-     },
-     {
-      "domain": "121ae3.rialona.at",
-      "count": 1
+      "domain": "member39.business-partner-center.com",
+      "count": 2
      }
     ]
    }
@@ -169,9 +169,9 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4717,
-    "critical_7d": 194,
-    "high_7d": 680,
+    "published_7d": 4510,
+    "critical_7d": 232,
+    "high_7d": 733,
     "critical_list": [
      {
       "cve": "CVE-2026-13403",
@@ -199,11 +199,6 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-130877",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
       "cve": "CVE-2026-151681",
       "score": 9.9,
       "severity": "CRITICAL"
@@ -220,6 +215,11 @@
      },
      {
       "cve": "CVE-2026-152749",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-152697",
       "score": 9.9,
       "severity": "CRITICAL"
      }
