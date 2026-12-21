@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T08:30:04Z",
- "date": "2026-12-20",
+ "generatedAt": "2026-12-21T09:18:08Z",
+ "date": "2026-12-21",
  "ok_sources": 5,
  "sources": {
   "infocon": {
@@ -132,34 +132,34 @@
     "top_domains": [
      {
       "domain": "www.roblox.com.ss",
-      "count": 6
+      "count": 8
      },
      {
-      "domain": "8cw12-p3e-hfws-yg7zw-07122026-aa.pages.dev",
+      "domain": "f.digital-sending.com",
       "count": 3
      },
      {
-      "domain": "support121.businesspartnerpage.com",
+      "domain": "naylaimuanuaroitroioiii.pages.dev",
       "count": 3
      },
      {
-      "domain": "u.to",
+      "domain": "roblox.com.ss",
       "count": 3
      },
      {
-      "domain": "ficohsahnseguro.vercel.app",
+      "domain": "roblox.et",
+      "count": 3
+     },
+     {
+      "domain": "tetes-air.pages.dev",
+      "count": 3
+     },
+     {
+      "domain": "amaz0n.com-verification-need-updateouay.162-222-205-219.cpanel.site",
       "count": 2
      },
      {
-      "domain": "id59.business-partner-center.com",
-      "count": 2
-     },
-     {
-      "domain": "ieur9934-work2.pages.dev",
-      "count": 2
-     },
-     {
-      "domain": "member39.business-partner-center.com",
+      "domain": "kocoenlogien.gitbook.io",
       "count": 2
      }
     ]
@@ -169,9 +169,9 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4510,
-    "critical_7d": 232,
-    "high_7d": 733,
+    "published_7d": 4835,
+    "critical_7d": 238,
+    "high_7d": 737,
     "critical_list": [
      {
       "cve": "CVE-2026-13403",
