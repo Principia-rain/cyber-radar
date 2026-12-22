@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-21T09:18:08Z",
- "date": "2026-12-21",
+ "generatedAt": "2026-12-22T09:17:25Z",
+ "date": "2026-12-22",
  "ok_sources": 5,
  "sources": {
   "infocon": {
@@ -20,7 +20,7 @@
    "status": "ok",
    "data": {
     "total": 1861,
-    "new_7d": 37,
+    "new_7d": 35,
     "released": "2026-12-18T19:46:51.5617Z",
     "recent": [
      {
@@ -132,34 +132,34 @@
     "top_domains": [
      {
       "domain": "www.roblox.com.ss",
-      "count": 8
+      "count": 6
      },
      {
-      "domain": "f.digital-sending.com",
+      "domain": "www.roblox.com.et",
+      "count": 5
+     },
+     {
+      "domain": "www.pierremathues.be",
+      "count": 4
+     },
+     {
+      "domain": "meulimite.online",
       "count": 3
      },
      {
-      "domain": "naylaimuanuaroitroioiii.pages.dev",
-      "count": 3
-     },
-     {
-      "domain": "roblox.com.ss",
-      "count": 3
-     },
-     {
-      "domain": "roblox.et",
-      "count": 3
-     },
-     {
-      "domain": "tetes-air.pages.dev",
-      "count": 3
-     },
-     {
-      "domain": "amaz0n.com-verification-need-updateouay.162-222-205-219.cpanel.site",
+      "domain": "netflix.frankpatch.top",
       "count": 2
      },
      {
-      "domain": "kocoenlogien.gitbook.io",
+      "domain": "rbcode.net",
+      "count": 2
+     },
+     {
+      "domain": "renewpremium.shop",
+      "count": 2
+     },
+     {
+      "domain": "roblox.ly",
       "count": 2
      }
     ]
@@ -169,15 +169,10 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4835,
-    "critical_7d": 238,
-    "high_7d": 737,
+    "published_7d": 4714,
+    "critical_7d": 193,
+    "high_7d": 699,
     "critical_list": [
-     {
-      "cve": "CVE-2026-13403",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-149353",
       "score": 10.0,
@@ -199,8 +194,8 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-151681",
-      "score": 9.9,
+      "cve": "CVE-2026-131524",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
@@ -220,6 +215,11 @@
      },
      {
       "cve": "CVE-2026-152697",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-127430",
       "score": 9.9,
       "severity": "CRITICAL"
      }
