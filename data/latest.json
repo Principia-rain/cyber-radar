@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-22T09:17:25Z",
- "date": "2026-12-22",
+ "generatedAt": "2026-12-23T08:56:23Z",
+ "date": "2026-12-23",
  "ok_sources": 5,
  "sources": {
   "infocon": {
@@ -19,10 +19,26 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1861,
-    "new_7d": 35,
-    "released": "2026-12-18T19:46:51.5617Z",
+    "total": 1863,
+    "new_7d": 15,
+    "released": "2026-12-22T17:44:22.387Z",
     "recent": [
+     {
+      "cve": "CVE-2026-138442",
+      "vendor": "ServiceNow",
+      "product": "ServiceNow AI Platform",
+      "added": "2026-12-22",
+      "ransomware": false,
+      "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“uns"
+     },
+     {
+      "cve": "CVE-2026-145459",
+      "vendor": "Apple",
+      "product": "iOS and iPadOS",
+      "added": "2026-12-22",
+      "ransomware": false,
+      "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a mal"
+     },
      {
       "cve": "CVE-2026-152070",
       "vendor": "Acronis",
@@ -86,22 +102,6 @@
       "added": "2026-12-18",
       "ransomware": false,
       "desc": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM"
-     },
-     {
-      "cve": "CVE-2026-155111",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "added": "2026-12-18",
-      "ransomware": false,
-      "desc": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in th"
-     },
-     {
-      "cve": "CVE-2026-155112",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "added": "2026-12-18",
-      "ransomware": false,
-      "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferenci"
      }
     ]
    }
@@ -131,35 +131,35 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "www.roblox.com.ss",
-      "count": 6
+      "domain": "qhmdcs8tc1-fdb7bf2f70.vercel.app",
+      "count": 17
      },
      {
-      "domain": "www.roblox.com.et",
+      "domain": "amazon-shopping-website.vercel.app",
       "count": 5
      },
      {
-      "domain": "www.pierremathues.be",
+      "domain": "www.roblox.com.et",
       "count": 4
      },
      {
-      "domain": "meulimite.online",
+      "domain": "africanarealestate.com",
       "count": 3
      },
      {
-      "domain": "netflix.frankpatch.top",
-      "count": 2
+      "domain": "g5.lu",
+      "count": 3
      },
      {
-      "domain": "rbcode.net",
-      "count": 2
+      "domain": "roblox.com.ss",
+      "count": 3
      },
      {
-      "domain": "renewpremium.shop",
-      "count": 2
+      "domain": "www.roblox.com.ss",
+      "count": 3
      },
      {
-      "domain": "roblox.ly",
+      "domain": "abc45-2.colemancarlo418htj2.workers.dev",
       "count": 2
      }
     ]
@@ -169,57 +169,57 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4714,
-    "critical_7d": 193,
-    "high_7d": 699,
+    "published_7d": 5157,
+    "critical_7d": 159,
+    "high_7d": 721,
     "critical_list": [
-     {
-      "cve": "CVE-2026-149353",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2025-33021",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-77126",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-152979",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-131524",
       "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-102440",
+      "cve": "CVE-2026-116373",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-152461",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-150559",
       "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-149352",
+      "cve": "CVE-2026-145683",
       "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-152749",
+      "cve": "CVE-2026-154329",
       "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-152697",
+      "cve": "CVE-2026-154632",
       "score": 9.9,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-127430",
+      "cve": "CVE-2026-154142",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-154890",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-155139",
       "score": 9.9,
       "severity": "CRITICAL"
      }
