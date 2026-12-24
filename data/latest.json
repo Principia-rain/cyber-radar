@@ -1,14 +1,12 @@
 {
- "generatedAt": "2026-12-23T08:56:23Z",
- "date": "2026-12-23",
- "ok_sources": 5,
+ "generatedAt": "2026-12-24T09:03:32Z",
+ "date": "2026-12-24",
+ "ok_sources": 4,
  "sources": {
   "infocon": {
    "label": "SANS ISC 威胁等级",
-   "status": "ok",
-   "data": {
-    "level": "green"
-   }
+   "status": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "scan_pressure": {
    "label": "全球端口扫描压力",
@@ -19,10 +17,42 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1863,
-    "new_7d": 15,
-    "released": "2026-12-22T17:44:22.387Z",
+    "total": 1867,
+    "new_7d": 16,
+    "released": "2026-12-23T17:48:01.4745Z",
     "recent": [
+     {
+      "cve": "CVE-2026-156442",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "added": "2026-12-23",
+      "ransomware": false,
+      "desc": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command "
+     },
+     {
+      "cve": "CVE-2026-156441",
+      "vendor": "Quantum",
+      "product": "CatDV",
+      "added": "2026-12-23",
+      "ransomware": false,
+      "desc": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allo"
+     },
+     {
+      "cve": "CVE-2026-125615",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "added": "2026-12-23",
+      "ransomware": false,
+      "desc": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows a"
+     },
+     {
+      "cve": "CVE-2026-144980",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "added": "2026-12-23",
+      "ransomware": false,
+      "desc": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows "
+     },
      {
       "cve": "CVE-2026-138442",
       "vendor": "ServiceNow",
@@ -70,38 +100,6 @@
       "added": "2026-12-18",
       "ransomware": false,
       "desc": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Co"
-     },
-     {
-      "cve": "CVE-2026-146868",
-      "vendor": "Mitel",
-      "product": "MiCollab and MiVoice",
-      "added": "2026-12-18",
-      "ransomware": false,
-      "desc": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upl"
-     },
-     {
-      "cve": "CVE-2026-146859",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "added": "2026-12-18",
-      "ransomware": false,
-      "desc": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferenci"
-     },
-     {
-      "cve": "CVE-2026-146857",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "added": "2026-12-18",
-      "ransomware": false,
-      "desc": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV)"
-     },
-     {
-      "cve": "CVE-2026-155117",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "added": "2026-12-18",
-      "ransomware": false,
-      "desc": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM"
      }
     ]
    }
@@ -131,36 +129,36 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "qhmdcs8tc1-fdb7bf2f70.vercel.app",
-      "count": 17
+      "domain": "onyx-yield-9185.pages.dev",
+      "count": 9
      },
      {
-      "domain": "amazon-shopping-website.vercel.app",
+      "domain": "google-map.info",
       "count": 5
      },
      {
-      "domain": "www.roblox.com.et",
+      "domain": "cn-latiolai-sklace.pages.dev",
       "count": 4
      },
      {
-      "domain": "africanarealestate.com",
-      "count": 3
+      "domain": "qhmdcs8tc1-fdb7bf2f70.vercel.app",
+      "count": 4
      },
      {
-      "domain": "g5.lu",
-      "count": 3
+      "domain": "sp5ct12-molvari-biz.pages.dev",
+      "count": 4
      },
      {
-      "domain": "roblox.com.ss",
-      "count": 3
+      "domain": "track-icloud.info",
+      "count": 4
      },
      {
       "domain": "www.roblox.com.ss",
-      "count": 3
+      "count": 4
      },
      {
-      "domain": "abc45-2.colemancarlo418htj2.workers.dev",
-      "count": 2
+      "domain": "naylaimuanuaroitroioiii.pages.dev",
+      "count": 3
      }
     ]
    }
@@ -169,15 +167,10 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 5157,
-    "critical_7d": 159,
-    "high_7d": 721,
+    "published_7d": 4788,
+    "critical_7d": 198,
+    "high_7d": 846,
     "critical_list": [
-     {
-      "cve": "CVE-2026-131524",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-116373",
       "score": 10.0,
@@ -189,38 +182,43 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-150559",
-      "score": 9.9,
+      "cve": "CVE-2026-128897",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-145683",
-      "score": 9.9,
+      "cve": "CVE-2026-128899",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-154329",
-      "score": 9.9,
+      "cve": "CVE-2026-132058",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-154632",
-      "score": 9.9,
+      "cve": "CVE-2026-155120",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-154142",
-      "score": 9.9,
+      "cve": "CVE-2026-155121",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-154890",
-      "score": 9.9,
+      "cve": "CVE-2026-115258",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-155139",
-      "score": 9.9,
+      "cve": "CVE-2026-156190",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-156192",
+      "score": 10.0,
       "severity": "CRITICAL"
      }
     ]
