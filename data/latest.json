@@ -1,12 +1,14 @@
 {
- "generatedAt": "2026-12-24T09:03:32Z",
- "date": "2026-12-24",
- "ok_sources": 4,
+ "generatedAt": "2026-12-25T09:16:06Z",
+ "date": "2026-12-25",
+ "ok_sources": 5,
  "sources": {
   "infocon": {
    "label": "SANS ISC 威胁等级",
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "data": {
+    "level": "green"
+   }
   },
   "scan_pressure": {
    "label": "全球端口扫描压力",
@@ -18,7 +20,7 @@
    "status": "ok",
    "data": {
     "total": 1867,
-    "new_7d": 16,
+    "new_7d": 6,
     "released": "2026-12-23T17:48:01.4745Z",
     "recent": [
      {
@@ -68,38 +70,6 @@
       "added": "2026-12-22",
       "ransomware": false,
       "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a mal"
-     },
-     {
-      "cve": "CVE-2026-152070",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "added": "2026-12-18",
-      "ransomware": false,
-      "desc": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the syste"
-     },
-     {
-      "cve": "CVE-2026-152079",
-      "vendor": "Acronis",
-      "product": "Acronis Backup",
-      "added": "2026-12-18",
-      "ransomware": false,
-      "desc": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows fo"
-     },
-     {
-      "cve": "CVE-2026-146888",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "added": "2026-12-18",
-      "ransomware": false,
-      "desc": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated re"
-     },
-     {
-      "cve": "CVE-2026-146879",
-      "vendor": "Mitel",
-      "product": "MiCollab",
-      "added": "2026-12-18",
-      "ransomware": false,
-      "desc": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Co"
      }
     ]
    }
@@ -129,36 +99,36 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "onyx-yield-9185.pages.dev",
-      "count": 9
+      "domain": "amazon-shopping-website.vercel.app",
+      "count": 8
      },
      {
-      "domain": "google-map.info",
-      "count": 5
+      "domain": "v1-farms.pancake.xyz",
+      "count": 6
      },
      {
-      "domain": "cn-latiolai-sklace.pages.dev",
+      "domain": "marvelous-naiad-21f3ee.netlify.app",
       "count": 4
      },
      {
-      "domain": "qhmdcs8tc1-fdb7bf2f70.vercel.app",
-      "count": 4
-     },
-     {
-      "domain": "sp5ct12-molvari-biz.pages.dev",
-      "count": 4
-     },
-     {
-      "domain": "track-icloud.info",
-      "count": 4
-     },
-     {
-      "domain": "www.roblox.com.ss",
-      "count": 4
-     },
-     {
-      "domain": "naylaimuanuaroitroioiii.pages.dev",
+      "domain": "differentiation-complexification-c6fd.90527901.workers.dev",
       "count": 3
+     },
+     {
+      "domain": "restore-ledgerlive-web.app",
+      "count": 3
+     },
+     {
+      "domain": "www.roblox.com.mw",
+      "count": 3
+     },
+     {
+      "domain": "www.roblox.ss",
+      "count": 3
+     },
+     {
+      "domain": "6721dsboards-73173sttingsdvice.74-163-88-173.cpanel.site",
+      "count": 2
      }
     ]
    }
@@ -167,20 +137,10 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4788,
-    "critical_7d": 198,
-    "high_7d": 846,
+    "published_7d": 4157,
+    "critical_7d": 173,
+    "high_7d": 726,
     "critical_list": [
-     {
-      "cve": "CVE-2026-116373",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-152461",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-128897",
       "score": 10.0,
@@ -219,6 +179,16 @@
      {
       "cve": "CVE-2026-156192",
       "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-86036",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-154903",
+      "score": 9.9,
       "severity": "CRITICAL"
      }
     ]
