@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25T09:16:06Z",
- "date": "2026-12-25",
+ "generatedAt": "2026-12-26T08:51:42Z",
+ "date": "2026-12-26",
  "ok_sources": 5,
  "sources": {
   "infocon": {
@@ -99,35 +99,35 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "amazon-shopping-website.vercel.app",
+      "domain": "www.roblox.com.ss",
       "count": 8
      },
      {
-      "domain": "v1-farms.pancake.xyz",
-      "count": 6
+      "domain": "www.roblox.com.pt",
+      "count": 5
      },
      {
-      "domain": "marvelous-naiad-21f3ee.netlify.app",
+      "domain": "melrox-sinter-biz-darvik-gelvon-sp7ct12.pages.dev",
       "count": 4
      },
      {
-      "domain": "differentiation-complexification-c6fd.90527901.workers.dev",
+      "domain": "lty47-owx-wc9s-u03k1-29-09-2026-hh.pages.dev",
       "count": 3
      },
      {
-      "domain": "restore-ledgerlive-web.app",
+      "domain": "www.roblox.com.et",
       "count": 3
      },
      {
-      "domain": "www.roblox.com.mw",
-      "count": 3
+      "domain": "7716dsboards-91123sttingsdvice.74-163-88-173.cpanel.site",
+      "count": 2
      },
      {
-      "domain": "www.roblox.ss",
-      "count": 3
+      "domain": "appsi.acherontamovebo.com",
+      "count": 2
      },
      {
-      "domain": "6721dsboards-73173sttingsdvice.74-163-88-173.cpanel.site",
+      "domain": "ebaymclaren-austin.eventshouse.app",
       "count": 2
      }
     ]
@@ -137,35 +137,10 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4157,
-    "critical_7d": 173,
-    "high_7d": 726,
+    "published_7d": 3912,
+    "critical_7d": 136,
+    "high_7d": 562,
     "critical_list": [
-     {
-      "cve": "CVE-2026-128897",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-128899",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-132058",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-155120",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-155121",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-115258",
       "score": 10.0,
@@ -187,8 +162,33 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-154903",
+      "cve": "CVE-2026-150035",
       "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-153060",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-155441",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-134857",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-11599",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-108370",
+      "score": 9.8,
       "severity": "CRITICAL"
      }
     ]
