@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-26T08:51:42Z",
- "date": "2026-12-26",
+ "generatedAt": "2026-12-27T09:04:48Z",
+ "date": "2026-12-27",
  "ok_sources": 5,
  "sources": {
   "infocon": {
@@ -96,22 +96,30 @@
    "label": "OpenPhish 钓鱼URL",
    "status": "ok",
    "data": {
-    "recent": 300,
+    "recent": 284,
     "top_domains": [
+     {
+      "domain": "cb-apple-pay-hackathon-uniswap.vercel.app",
+      "count": 10
+     },
+     {
+      "domain": "www.roblox.com.pt",
+      "count": 10
+     },
      {
       "domain": "www.roblox.com.ss",
       "count": 8
      },
      {
-      "domain": "www.roblox.com.pt",
-      "count": 5
-     },
-     {
-      "domain": "melrox-sinter-biz-darvik-gelvon-sp7ct12.pages.dev",
+      "domain": "u.gy",
       "count": 4
      },
      {
-      "domain": "lty47-owx-wc9s-u03k1-29-09-2026-hh.pages.dev",
+      "domain": "verication-casefb281826.vercel.app",
+      "count": 4
+     },
+     {
+      "domain": "g5.lu",
       "count": 3
      },
      {
@@ -119,15 +127,7 @@
       "count": 3
      },
      {
-      "domain": "7716dsboards-91123sttingsdvice.74-163-88-173.cpanel.site",
-      "count": 2
-     },
-     {
-      "domain": "appsi.acherontamovebo.com",
-      "count": 2
-     },
-     {
-      "domain": "ebaymclaren-austin.eventshouse.app",
+      "domain": "17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
       "count": 2
      }
     ]
@@ -137,7 +137,7 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 3912,
+    "published_7d": 4173,
     "critical_7d": 136,
     "high_7d": 562,
     "critical_list": [
