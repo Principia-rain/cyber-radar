@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-27T09:04:48Z",
- "date": "2026-12-27",
+ "generatedAt": "2026-12-28T10:01:30Z",
+ "date": "2026-12-28",
  "ok_sources": 5,
  "sources": {
   "infocon": {
@@ -96,30 +96,30 @@
    "label": "OpenPhish 钓鱼URL",
    "status": "ok",
    "data": {
-    "recent": 284,
+    "recent": 235,
     "top_domains": [
      {
-      "domain": "cb-apple-pay-hackathon-uniswap.vercel.app",
-      "count": 10
-     },
-     {
       "domain": "www.roblox.com.pt",
-      "count": 10
+      "count": 11
      },
      {
-      "domain": "www.roblox.com.ss",
-      "count": 8
-     },
-     {
-      "domain": "u.gy",
-      "count": 4
-     },
-     {
-      "domain": "verication-casefb281826.vercel.app",
-      "count": 4
+      "domain": "www.roblox.com.in",
+      "count": 6
      },
      {
       "domain": "g5.lu",
+      "count": 4
+     },
+     {
+      "domain": "www.roblox.com.ss",
+      "count": 4
+     },
+     {
+      "domain": "coinbase-advanced-trial.pages.dev",
+      "count": 3
+     },
+     {
+      "domain": "projecttristar.net",
       "count": 3
      },
      {
@@ -127,7 +127,7 @@
       "count": 3
      },
      {
-      "domain": "17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
+      "domain": "35bar.anixas.at",
       "count": 2
      }
     ]
@@ -137,43 +137,18 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 4173,
-    "critical_7d": 136,
-    "high_7d": 562,
+    "published_7d": 3907,
+    "critical_7d": 132,
+    "high_7d": 498,
     "critical_list": [
      {
-      "cve": "CVE-2026-115258",
+      "cve": "CVE-2026-102659",
       "score": 10.0,
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-156190",
+      "cve": "CVE-2026-102738",
       "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-156192",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-86036",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-150035",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-153060",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-155441",
-      "score": 9.9,
       "severity": "CRITICAL"
      },
      {
@@ -187,8 +162,33 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-108370",
-      "score": 9.8,
+      "cve": "CVE-2026-156546",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-121278",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-119015",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-119016",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-158189",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-158192",
+      "score": 9.9,
       "severity": "CRITICAL"
      }
     ]
