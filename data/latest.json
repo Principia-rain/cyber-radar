@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-28T10:01:30Z",
- "date": "2026-12-28",
- "ok_sources": 5,
+ "generatedAt": "2026-12-29T09:48:01Z",
+ "date": "2026-12-29",
+ "ok_sources": 4,
  "sources": {
   "infocon": {
    "label": "SANS ISC 威胁等级",
@@ -19,10 +19,34 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1867,
-    "new_7d": 6,
-    "released": "2026-12-23T17:48:01.4745Z",
+    "total": 1870,
+    "new_7d": 7,
+    "released": "2026-12-28T18:50:03.3861Z",
     "recent": [
+     {
+      "cve": "CVE-2026-152654",
+      "vendor": "SonicWall",
+      "product": "SMA1000 Appliances",
+      "added": "2026-12-28",
+      "ransomware": false,
+      "desc": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in "
+     },
+     {
+      "cve": "CVE-2026-139968",
+      "vendor": "Six Apart",
+      "product": "Movable Type",
+      "added": "2026-12-28",
+      "ransomware": false,
+      "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticat"
+     },
+     {
+      "cve": "CVE-2026-155261",
+      "vendor": "Rocket Software",
+      "product": "Rocket Terminal Emulator",
+      "added": "2026-12-28",
+      "ransomware": false,
+      "desc": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for"
+     },
      {
       "cve": "CVE-2026-156442",
       "vendor": "Quantum",
@@ -54,22 +78,6 @@
       "added": "2026-12-23",
       "ransomware": false,
       "desc": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows "
-     },
-     {
-      "cve": "CVE-2026-138442",
-      "vendor": "ServiceNow",
-      "product": "ServiceNow AI Platform",
-      "added": "2026-12-22",
-      "ransomware": false,
-      "desc": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“uns"
-     },
-     {
-      "cve": "CVE-2026-145459",
-      "vendor": "Apple",
-      "product": "iOS and iPadOS",
-      "added": "2026-12-22",
-      "ransomware": false,
-      "desc": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a mal"
      }
     ]
    }
@@ -96,103 +104,47 @@
    "label": "OpenPhish 钓鱼URL",
    "status": "ok",
    "data": {
-    "recent": 235,
+    "recent": 300,
     "top_domains": [
      {
+      "domain": "17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
+      "count": 12
+     },
+     {
+      "domain": "blainebrasseur-cubuvia.pages.dev",
+      "count": 7
+     },
+     {
+      "domain": "business-for-strategy.pages.dev",
+      "count": 5
+     },
+     {
       "domain": "www.roblox.com.pt",
-      "count": 11
-     },
-     {
-      "domain": "www.roblox.com.in",
-      "count": 6
-     },
-     {
-      "domain": "g5.lu",
-      "count": 4
+      "count": 5
      },
      {
       "domain": "www.roblox.com.ss",
       "count": 4
      },
      {
-      "domain": "coinbase-advanced-trial.pages.dev",
+      "domain": "docusign-server-stat-pzaw.bolt.host",
       "count": 3
      },
      {
-      "domain": "projecttristar.net",
+      "domain": "my-instagram-clone-chi.vercel.app",
       "count": 3
      },
      {
-      "domain": "www.roblox.com.et",
+      "domain": "roblox.com.pt",
       "count": 3
-     },
-     {
-      "domain": "35bar.anixas.at",
-      "count": 2
      }
     ]
    }
   },
   "nvd": {
    "label": "NVD 新披露 CVE",
-   "status": "ok",
-   "data": {
-    "published_7d": 3907,
-    "critical_7d": 132,
-    "high_7d": 498,
-    "critical_list": [
-     {
-      "cve": "CVE-2026-102659",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-102738",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-134857",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-11599",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-156546",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-121278",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-119015",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-119016",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-158189",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-158192",
-      "score": 9.9,
-      "severity": "CRITICAL"
-     }
-    ]
-   }
+   "status": "error",
+   "error": "TimeoutError: The read operation timed out"
   }
  }
 }
