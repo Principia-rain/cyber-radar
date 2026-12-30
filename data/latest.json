@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-29T09:48:01Z",
- "date": "2026-12-29",
- "ok_sources": 4,
+ "generatedAt": "2026-12-30T09:39:00Z",
+ "date": "2026-12-30",
+ "ok_sources": 5,
  "sources": {
   "infocon": {
    "label": "SANS ISC 威胁等级",
@@ -19,10 +19,42 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1870,
+    "total": 1874,
     "new_7d": 7,
-    "released": "2026-12-28T18:50:03.3861Z",
+    "released": "2026-12-29T17:48:43.0698Z",
     "recent": [
+     {
+      "cve": "CVE-2026-161211",
+      "vendor": "Validator",
+      "product": "Nu.Validator",
+      "added": "2026-12-29",
+      "ransomware": false,
+      "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can al"
+     },
+     {
+      "cve": "CVE-2026-52728",
+      "vendor": "pluginsGLPI",
+      "product": "GenericObject",
+      "added": "2026-12-29",
+      "ransomware": false,
+      "desc": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object"
+     },
+     {
+      "cve": "CVE-2020-15175",
+      "vendor": "GLPI Project / Teclib",
+      "product": "GLPI",
+      "added": "2026-12-29",
+      "ransomware": false,
+      "desc": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the plug"
+     },
+     {
+      "cve": "CVE-2026-149358",
+      "vendor": "CAREL",
+      "product": "boss Supervisors",
+      "added": "2026-12-29",
+      "ransomware": false,
+      "desc": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker"
+     },
      {
       "cve": "CVE-2026-152654",
       "vendor": "SonicWall",
@@ -46,38 +78,6 @@
       "added": "2026-12-28",
       "ransomware": false,
       "desc": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for"
-     },
-     {
-      "cve": "CVE-2026-156442",
-      "vendor": "Quantum",
-      "product": "CatDV",
-      "added": "2026-12-23",
-      "ransomware": false,
-      "desc": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command "
-     },
-     {
-      "cve": "CVE-2026-156441",
-      "vendor": "Quantum",
-      "product": "CatDV",
-      "added": "2026-12-23",
-      "ransomware": false,
-      "desc": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allo"
-     },
-     {
-      "cve": "CVE-2026-125615",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "added": "2026-12-23",
-      "ransomware": false,
-      "desc": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows a"
-     },
-     {
-      "cve": "CVE-2026-144980",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "added": "2026-12-23",
-      "ransomware": false,
-      "desc": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows "
      }
     ]
    }
@@ -107,35 +107,35 @@
     "recent": 300,
     "top_domains": [
      {
-      "domain": "17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev",
-      "count": 12
+      "domain": "blainebrasseur-cubuvia.pages.dev",
+      "count": 11
      },
      {
-      "domain": "blainebrasseur-cubuvia.pages.dev",
+      "domain": "jus-sup-21399932.pages.dev",
       "count": 7
      },
      {
-      "domain": "business-for-strategy.pages.dev",
-      "count": 5
+      "domain": "choose-dufreneclay.pages.dev",
+      "count": 6
      },
      {
       "domain": "www.roblox.com.pt",
-      "count": 5
-     },
-     {
-      "domain": "www.roblox.com.ss",
       "count": 4
      },
      {
-      "domain": "docusign-server-stat-pzaw.bolt.host",
+      "domain": "97582940-4ufn732hgn3k0.pages.dev",
       "count": 3
      },
      {
-      "domain": "my-instagram-clone-chi.vercel.app",
+      "domain": "ngovanquytruong-bot.github.io",
       "count": 3
      },
      {
       "domain": "roblox.com.pt",
+      "count": 3
+     },
+     {
+      "domain": "www.roblox.com.ss",
       "count": 3
      }
     ]
@@ -143,8 +143,64 @@
   },
   "nvd": {
    "label": "NVD 新披露 CVE",
-   "status": "error",
-   "error": "TimeoutError: The read operation timed out"
+   "status": "ok",
+   "data": {
+    "published_7d": 3275,
+    "critical_7d": 188,
+    "high_7d": 714,
+    "critical_list": [
+     {
+      "cve": "CVE-2026-158912",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-158921",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-158923",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-159152",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-149378",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-159443",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-160317",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-160651",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-160603",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-145722",
+      "score": 10.0,
+      "severity": "CRITICAL"
+     }
+    ]
+   }
   }
  }
 }
