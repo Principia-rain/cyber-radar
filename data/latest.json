@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-30T09:39:00Z",
- "date": "2026-12-30",
+ "generatedAt": "2026-12-31T09:39:09Z",
+ "date": "2026-12-31",
  "ok_sources": 5,
  "sources": {
   "infocon": {
@@ -19,10 +19,74 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1874,
-    "new_7d": 7,
-    "released": "2026-12-29T17:48:43.0698Z",
+    "total": 1882,
+    "new_7d": 15,
+    "released": "2026-12-30T15:51:05.4745Z",
     "recent": [
+     {
+      "cve": "CVE-2026-107105",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "added": "2026-12-30",
+      "ransomware": false,
+      "desc": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerabilit"
+     },
+     {
+      "cve": "CVE-2026-149566",
+      "vendor": "Broadcom",
+      "product": "VMware vCenter",
+      "added": "2026-12-30",
+      "ransomware": false,
+      "desc": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that"
+     },
+     {
+      "cve": "CVE-2026-13403",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "added": "2026-12-30",
+      "ransomware": false,
+      "desc": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF ge"
+     },
+     {
+      "cve": "CVE-2026-107101",
+      "vendor": "Trellix",
+      "product": "Trellix HX Console",
+      "added": "2026-12-30",
+      "ransomware": false,
+      "desc": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Ho"
+     },
+     {
+      "cve": "CVE-2026-94182",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "added": "2026-12-30",
+      "ransomware": false,
+      "desc": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functiona"
+     },
+     {
+      "cve": "CVE-2026-160616",
+      "vendor": "PaperCut",
+      "product": "PaperCut NG/MF",
+      "added": "2026-12-30",
+      "ransomware": false,
+      "desc": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external A"
+     },
+     {
+      "cve": "CVE-2026-160618",
+      "vendor": "PaperCut",
+      "product": "NG/MF",
+      "added": "2026-12-30",
+      "ransomware": false,
+      "desc": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privile"
+     },
+     {
+      "cve": "CVE-2026-160619",
+      "vendor": "PaperCut",
+      "product": "MF",
+      "added": "2026-12-30",
+      "ransomware": false,
+      "desc": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker ab"
+     },
      {
       "cve": "CVE-2026-161211",
       "vendor": "Validator",
@@ -38,46 +102,6 @@
       "added": "2026-12-29",
       "ransomware": false,
       "desc": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object"
-     },
-     {
-      "cve": "CVE-2020-15175",
-      "vendor": "GLPI Project / Teclib",
-      "product": "GLPI",
-      "added": "2026-12-29",
-      "ransomware": false,
-      "desc": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the plug"
-     },
-     {
-      "cve": "CVE-2026-149358",
-      "vendor": "CAREL",
-      "product": "boss Supervisors",
-      "added": "2026-12-29",
-      "ransomware": false,
-      "desc": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker"
-     },
-     {
-      "cve": "CVE-2026-152654",
-      "vendor": "SonicWall",
-      "product": "SMA1000 Appliances",
-      "added": "2026-12-28",
-      "ransomware": false,
-      "desc": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in "
-     },
-     {
-      "cve": "CVE-2026-139968",
-      "vendor": "Six Apart",
-      "product": "Movable Type",
-      "added": "2026-12-28",
-      "ransomware": false,
-      "desc": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticat"
-     },
-     {
-      "cve": "CVE-2026-155261",
-      "vendor": "Rocket Software",
-      "product": "Rocket Terminal Emulator",
-      "added": "2026-12-28",
-      "ransomware": false,
-      "desc": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for"
      }
     ]
    }
@@ -108,34 +132,34 @@
     "top_domains": [
      {
       "domain": "blainebrasseur-cubuvia.pages.dev",
-      "count": 11
+      "count": 10
      },
      {
-      "domain": "jus-sup-21399932.pages.dev",
-      "count": 7
+      "domain": "jvnls.baustellen.shop",
+      "count": 5
      },
      {
-      "domain": "choose-dufreneclay.pages.dev",
-      "count": 6
+      "domain": "trustwallet.com-acc.cc",
+      "count": 5
+     },
+     {
+      "domain": "trustwallet.com-security.vip",
+      "count": 5
+     },
+     {
+      "domain": "trustwallet.com-web3.cc",
+      "count": 5
      },
      {
       "domain": "www.roblox.com.pt",
-      "count": 4
+      "count": 5
      },
      {
-      "domain": "97582940-4ufn732hgn3k0.pages.dev",
+      "domain": "trustwallet.com-token.cc",
       "count": 3
      },
      {
-      "domain": "ngovanquytruong-bot.github.io",
-      "count": 3
-     },
-     {
-      "domain": "roblox.com.pt",
-      "count": 3
-     },
-     {
-      "domain": "www.roblox.com.ss",
+      "domain": "www.roblox.ly",
       "count": 3
      }
     ]
@@ -145,35 +169,10 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 3275,
-    "critical_7d": 188,
-    "high_7d": 714,
+    "published_7d": 3132,
+    "critical_7d": 179,
+    "high_7d": 632,
     "critical_list": [
-     {
-      "cve": "CVE-2026-158912",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-158921",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-158923",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-159152",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
-     {
-      "cve": "CVE-2026-149378",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-159443",
       "score": 10.0,
@@ -197,6 +196,31 @@
      {
       "cve": "CVE-2026-145722",
       "score": 10.0,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-146900",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-160913",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-161178",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-161180",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-161262",
+      "score": 9.9,
       "severity": "CRITICAL"
      }
     ]
