@@ -1,14 +1,12 @@
 {
- "generatedAt": "2026-12-31T09:39:09Z",
- "date": "2026-12-31",
- "ok_sources": 5,
+ "generatedAt": "2027-01-01T09:57:49Z",
+ "date": "2027-01-01",
+ "ok_sources": 4,
  "sources": {
   "infocon": {
    "label": "SANS ISC 威胁等级",
-   "status": "ok",
-   "data": {
-    "level": "green"
-   }
+   "status": "error",
+   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
   },
   "scan_pressure": {
    "label": "全球端口扫描压力",
@@ -19,10 +17,18 @@
    "label": "CISA KEV 在野利用漏洞",
    "status": "ok",
    "data": {
-    "total": 1882,
-    "new_7d": 15,
-    "released": "2026-12-30T15:51:05.4745Z",
+    "total": 1883,
+    "new_7d": 16,
+    "released": "2026-12-31T16:00:17.7836Z",
     "recent": [
+     {
+      "cve": "CVE-2026-160777",
+      "vendor": "Halo Service Solutions",
+      "product": "HaloPSA",
+      "added": "2026-12-31",
+      "ransomware": false,
+      "desc": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel "
+     },
      {
       "cve": "CVE-2026-107105",
       "vendor": "Trellix",
@@ -94,14 +100,6 @@
       "added": "2026-12-29",
       "ransomware": false,
       "desc": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can al"
-     },
-     {
-      "cve": "CVE-2026-52728",
-      "vendor": "pluginsGLPI",
-      "product": "GenericObject",
-      "added": "2026-12-29",
-      "ransomware": false,
-      "desc": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object"
      }
     ]
    }
@@ -131,35 +129,35 @@
     "recent": 300,
     "top_domains": [
      {
+      "domain": "ew-uniswap.vercel.app",
+      "count": 9
+     },
+     {
       "domain": "blainebrasseur-cubuvia.pages.dev",
-      "count": 10
+      "count": 7
      },
      {
-      "domain": "jvnls.baustellen.shop",
-      "count": 5
-     },
-     {
-      "domain": "trustwallet.com-acc.cc",
-      "count": 5
-     },
-     {
-      "domain": "trustwallet.com-security.vip",
-      "count": 5
-     },
-     {
-      "domain": "trustwallet.com-web3.cc",
-      "count": 5
+      "domain": "request-checksid-7957522251.pages.dev",
+      "count": 6
      },
      {
       "domain": "www.roblox.com.pt",
-      "count": 5
+      "count": 6
      },
      {
-      "domain": "trustwallet.com-token.cc",
+      "domain": "belnor-vantix-biz-horvex-dralik-fdp1912.pages.dev",
       "count": 3
      },
      {
-      "domain": "www.roblox.ly",
+      "domain": "btdh-0x8t6v-awl75-p8wm-vfx.pages.dev",
+      "count": 3
+     },
+     {
+      "domain": "customer-sp-bikashdaoust.pages.dev",
+      "count": 3
+     },
+     {
+      "domain": "daftloginauth.com",
       "count": 3
      }
     ]
@@ -169,15 +167,10 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 3132,
-    "critical_7d": 179,
-    "high_7d": 632,
+    "published_7d": 3331,
+    "critical_7d": 172,
+    "high_7d": 583,
     "critical_list": [
-     {
-      "cve": "CVE-2026-159443",
-      "score": 10.0,
-      "severity": "CRITICAL"
-     },
      {
       "cve": "CVE-2026-160317",
       "score": 10.0,
@@ -220,6 +213,11 @@
      },
      {
       "cve": "CVE-2026-161262",
+      "score": 9.9,
+      "severity": "CRITICAL"
+     },
+     {
+      "cve": "CVE-2026-161268",
       "score": 9.9,
       "severity": "CRITICAL"
      }

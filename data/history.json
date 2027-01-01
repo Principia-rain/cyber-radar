@@ -713,5 +713,16 @@
   "published_7d": 3132,
   "critical_7d": 179,
   "ok_sources": 5
+ },
+ {
+  "date": "2027-01-01",
+  "infocon": "unknown",
+  "kev_total": 1883,
+  "kev_new_7d": 16,
+  "c2_ips": 5,
+  "phish_recent": 300,
+  "published_7d": 3331,
+  "critical_7d": 172,
+  "ok_sources": 4
  }
 ]
