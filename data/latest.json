@@ -1,12 +1,14 @@
 {
- "generatedAt": "2027-01-01T09:57:49Z",
- "date": "2027-01-01",
- "ok_sources": 4,
+ "generatedAt": "2027-01-02T09:25:04Z",
+ "date": "2027-01-02",
+ "ok_sources": 5,
  "sources": {
   "infocon": {
    "label": "SANS ISC 威胁等级",
-   "status": "error",
-   "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "status": "ok",
+   "data": {
+    "level": "green"
+   }
   },
   "scan_pressure": {
    "label": "全球端口扫描压力",
@@ -126,39 +128,39 @@
    "label": "OpenPhish 钓鱼URL",
    "status": "ok",
    "data": {
-    "recent": 300,
+    "recent": 251,
     "top_domains": [
      {
-      "domain": "ew-uniswap.vercel.app",
-      "count": 9
-     },
-     {
       "domain": "blainebrasseur-cubuvia.pages.dev",
-      "count": 7
-     },
-     {
-      "domain": "request-checksid-7957522251.pages.dev",
-      "count": 6
+      "count": 11
      },
      {
       "domain": "www.roblox.com.pt",
-      "count": 6
+      "count": 4
      },
      {
       "domain": "belnor-vantix-biz-horvex-dralik-fdp1912.pages.dev",
       "count": 3
      },
      {
-      "domain": "btdh-0x8t6v-awl75-p8wm-vfx.pages.dev",
+      "domain": "check-smulti-993032.pages.dev",
       "count": 3
      },
      {
-      "domain": "customer-sp-bikashdaoust.pages.dev",
+      "domain": "roblox.com.et",
       "count": 3
      },
      {
-      "domain": "daftloginauth.com",
+      "domain": "vh24375.vh.net.pl",
       "count": 3
+     },
+     {
+      "domain": "appeal-center83836.bond",
+      "count": 2
+     },
+     {
+      "domain": "check-multi-9934519.pages.dev",
+      "count": 2
      }
     ]
    }
@@ -167,8 +169,8 @@
    "label": "NVD 新披露 CVE",
    "status": "ok",
    "data": {
-    "published_7d": 3331,
-    "critical_7d": 172,
+    "published_7d": 3379,
+    "critical_7d": 194,
     "high_7d": 583,
     "critical_list": [
      {
@@ -192,8 +194,8 @@
       "severity": "CRITICAL"
      },
      {
-      "cve": "CVE-2026-146900",
-      "score": 9.9,
+      "cve": "CVE-2026-161581",
+      "score": 10.0,
       "severity": "CRITICAL"
      },
      {
